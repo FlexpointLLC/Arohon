@@ -19,7 +19,7 @@ const load = () =>
 
 /** Cloudflare Turnstile, managed mode. Invisible for most people; shows a checkbox only when Cloudflare is unsure.
  *  Inside a form it adds the cf-turnstile-response field. Renders nothing until the site key is set. */
-export function Turnstile({ onToken, resetKey }: { onToken?: (t: string) => void; resetKey?: unknown }) {
+export function Turnstile({ onToken, resetKey, visible }: { onToken?: (t: string) => void; resetKey?: unknown; visible?: boolean }) {
   const box = useRef<HTMLDivElement>(null);
   const id = useRef<string>('');
   const cb = useRef(onToken);
@@ -32,7 +32,7 @@ export function Turnstile({ onToken, resetKey }: { onToken?: (t: string) => void
       if (gone || !box.current || !window.turnstile) return;
       id.current = window.turnstile.render(box.current, {
         sitekey: SITE_KEY,
-        appearance: 'interaction-only',
+        appearance: visible ? 'always' : 'interaction-only',
         theme: document.documentElement.classList.contains('dark') ? 'dark' : 'light',
         callback: (t: string) => cb.current?.(t),
         'refresh-expired': 'auto',
@@ -49,5 +49,5 @@ export function Turnstile({ onToken, resetKey }: { onToken?: (t: string) => void
     if (resetKey && id.current) window.turnstile?.reset(id.current);
   }, [resetKey]);
 
-  return SITE_KEY ? <div ref={box} className="mt-5 flex justify-center empty:hidden" /> : null;
+  return SITE_KEY ? <div ref={box} className={visible ? 'flex min-h-[65px] justify-center' : 'mt-5 flex justify-center empty:hidden'} /> : null;
 }

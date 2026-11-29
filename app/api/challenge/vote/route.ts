@@ -18,7 +18,7 @@ export async function POST(req: Request) {
   if ((await checkBotId({ advancedOptions: { checkLevel: 'basic' } })).isBot) return NextResponse.json({ error: 'Couldn’t verify your browser. Refresh the page and try again.' }, { status: 403 });
 
   const jar = await cookies();
-  if (!isHuman(jar.get('ch_human')?.value)) return NextResponse.json({ error: 'Checking you’re human. Wait a second and tap again.' }, { status: 403 });
+  if (!isHuman(jar.get('ch_human')?.value)) return NextResponse.json({ error: 'Quick check needed.', human: true }, { status: 403 });
   let voter = jar.get('ch_voter')?.value;
   const fresh = !voter || !/^[0-9a-f-]{36}$/.test(voter);
   if (fresh) voter = crypto.randomUUID();

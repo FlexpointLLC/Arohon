@@ -79,6 +79,7 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
   const [sort, setSort] = useState<'top' | 'new'>('top');
   const [q, setQ] = useState('');
   const [toast, setToast] = useState('');
+  const [check, setCheck] = useState<string | null>(null); // entry waiting on a Cloudflare check
   const [mounted, setMounted] = useState(false);
   const search = useRef<HTMLInputElement>(null);
   const busy = useRef(new Set<string>());
@@ -118,6 +119,10 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
   const total = rows.reduce((s, r) => s + r.votes, 0);
   const open = !mounted || isOpen(c);
 
+  // trades a Cloudflare token for an hour of voting
+  const human = (token: string) =>
+    fetch('/api/challenge/human', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token }) }).then((r) => r.ok, () => false);
+
   async function vote(id: string) {
     if (busy.current.has(id)) return;
     busy.current.add(id);
@@ -137,6 +142,8 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
     try {
       const res = await fetch('/api/challenge/vote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ entry: id }) });
       const j = await res.json().catch(() => ({}));
+      // Cloudflare wasn't sure in the background: show its check right here, then cast the vote
+      if (res.status === 403 && j.human) return void (flip(was), setCheck(id));
       if (!res.ok) throw new Error(j.error || 'Couldn’t save your vote.');
       setRows((rs) => rs.map((r) => (r.id === id ? { ...r, votes: j.votes } : r)));
       setMine((m) => {
@@ -296,7 +303,38 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
         )}
       </div>
 
-      <Turnstile onToken={(token) => void fetch('/api/challenge/human', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token }) })} />
+      <Turnstile onToken={human} />
+
+      <AnimatePresence>
+        {check && (
+          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }} onClick={() => setCheck(null)} className="fixed inset-0 z-50 flex items-end justify-center bg-black/40 p-4 backdrop-blur-sm sm:items-center">
+            <motion.div
+              role="dialog"
+              aria-modal
+              aria-labelledby="check-title"
+              initial={{ opacity: 0, y: 24, scale: 0.98 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: 24, scale: 0.98 }}
+              transition={{ duration: 0.3, ease }}
+              onClick={(e) => e.stopPropagation()}
+              className={`w-full max-w-sm rounded-2xl border bg-white p-6 text-center shadow-2xl dark:bg-[#111113] ${line}`}
+            >
+              <p id="check-title" className="text-[17px] font-medium">Quick check</p>
+              <p className={`mt-1.5 text-[14px] leading-relaxed ${muted}`}>Tap the box so we know you’re a person. Your vote goes in right after.</p>
+              <div className="mt-5">
+                <Turnstile visible onToken={async (token) => {
+                  const id = check;
+                  if (await human(token)) {
+                    setCheck(null);
+                    vote(id);
+                  } else setToast('Check failed. Refresh the page and try again.');
+                }} />
+              </div>
+              <button onClick={() => setCheck(null)} className={`mt-5 w-full rounded-full border py-3 text-[14px] ${line}`}>Cancel</button>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       <p className={`mt-8 text-[13px] leading-relaxed ${muted}`}>
         One vote per project per person. Votes help the judges see what people love; the Arohon team picks the winners, see the FAQ on the{' '}
