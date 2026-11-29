@@ -1,22 +1,29 @@
 import { NextResponse } from 'next/server';
 import { cookies, headers } from 'next/headers';
+import { checkBotId } from 'botid/server';
 import { dbReady, toggleVote } from '@/lib/challengeDb';
 
-// ponytail: one vote per browser (cookie) plus a cap per network in the database. Add GitHub sign in if the board gets gamed.
+// Layers against vote scripts: real browser (BotID), Bangladesh IP, one vote per browser cookie and per IP, rate caps in the database.
+// ponytail: no login. Add Google sign in to vote if scripts get past this.
 export async function POST(req: Request) {
   if (!dbReady) return NextResponse.json({ error: 'Voting is not open yet.' }, { status: 503 });
   const { entry } = await req.json().catch(() => ({}));
   if (typeof entry !== 'string' || !/^[0-9a-f-]{36}$/.test(entry)) return NextResponse.json({ error: 'Invalid entry' }, { status: 400 });
 
+  const h = await headers();
+  // Vercel sets this header itself, so a client can't fake it. Missing off Vercel (local dev), where we let it through.
+  const country = h.get('x-vercel-ip-country') || '';
+  if (process.env.VERCEL && country !== 'BD') return NextResponse.json({ error: 'Voting is open in Bangladesh only. Turn off your VPN and try again.' }, { status: 403 });
+  if ((await checkBotId({ advancedOptions: { checkLevel: 'basic' } })).isBot) return NextResponse.json({ error: 'Couldn’t verify your browser. Refresh the page and try again.' }, { status: 403 });
+
   const jar = await cookies();
   let voter = jar.get('ch_voter')?.value;
   const fresh = !voter || !/^[0-9a-f-]{36}$/.test(voter);
   if (fresh) voter = crypto.randomUUID();
-  const h = await headers();
   const ip = (h.get('x-forwarded-for') || '').split(',')[0].trim() || h.get('x-real-ip') || 'unknown';
 
   try {
-    const r = await toggleVote(entry, voter!, ip);
+    const r = await toggleVote(entry, voter!, ip, country);
     if (r.error === 'limit') return NextResponse.json({ error: 'You already voted for this project.' }, { status: 429 });
     if (r.error === 'busy') return NextResponse.json({ error: 'Lots of votes right now. Try again in a minute.' }, { status: 429 });
     if (r.error) return NextResponse.json({ error: 'Entry not found' }, { status: 404 });

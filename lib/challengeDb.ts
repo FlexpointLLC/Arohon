@@ -41,8 +41,8 @@ export async function saveEntry(e: EntryIn) {
   return { receipt: e.receipt, exists: false };
 }
 
-export const toggleVote = (entry: string, voter: string, ip: string) =>
+export const toggleVote = (entry: string, voter: string, ip: string, country = '') =>
   sb<{ voted?: boolean; votes?: number; error?: string }>('rpc/challenge_toggle_vote', {
     method: 'POST',
-    body: JSON.stringify({ p_entry: entry, p_voter: voter, p_ip: createHash('sha256').update(`${ip}|${key}`).digest('hex').slice(0, 32) }),
+    body: JSON.stringify({ p_entry: entry, p_voter: voter, p_ip: createHash('sha256').update(`${ip}|${key}`).digest('hex').slice(0, 32), p_country: country }),
   });

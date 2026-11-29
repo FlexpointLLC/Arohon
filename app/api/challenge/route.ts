@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { checkBotId } from 'botid/server';
 import { clean, isEmail, sendMail, table } from '@/lib/mail';
 import { challengeBySlug, isOpen } from '@/lib/challenges';
 import { dbReady, saveEntry } from '@/lib/challengeDb';
@@ -17,6 +18,7 @@ export async function POST(req: Request) {
   const form = await req.formData().catch(() => null);
   if (!form) return NextResponse.json({ error: 'Invalid request' }, { status: 400 });
   if (clean(form.get('website'), 200)) return NextResponse.json({ ok: true, id: 'ok' }); // honeypot
+  if ((await checkBotId({ advancedOptions: { checkLevel: 'basic' } })).isBot) return NextResponse.json({ error: 'Couldn’t verify your browser. Refresh the page and try again.' }, { status: 403 });
 
   const c = challengeBySlug(clean(form.get('challenge'), 80));
   if (!c) return NextResponse.json({ error: 'Unknown challenge' }, { status: 400 });
