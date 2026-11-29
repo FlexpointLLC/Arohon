@@ -3,6 +3,7 @@ import { checkBotId } from 'botid/server';
 import { clean, isEmail, sendMail, table } from '@/lib/mail';
 import { challengeBySlug, isOpen } from '@/lib/challenges';
 import { dbReady, saveEntry } from '@/lib/challengeDb';
+import { verifyTurnstile } from '@/lib/turnstile';
 
 const isUrl = (s: string) => {
   try {
@@ -19,6 +20,9 @@ export async function POST(req: Request) {
   if (!form) return NextResponse.json({ error: 'Invalid request' }, { status: 400 });
   if (clean(form.get('website'), 200)) return NextResponse.json({ ok: true, id: 'ok' }); // honeypot
   if ((await checkBotId({ advancedOptions: { checkLevel: 'basic' } })).isBot) return NextResponse.json({ error: 'Couldn’t verify your browser. Refresh the page and try again.' }, { status: 403 });
+
+  const ip = (req.headers.get('x-forwarded-for') || '').split(',')[0].trim();
+  if (!(await verifyTurnstile(clean(form.get('cf-turnstile-response'), 4000), ip))) return NextResponse.json({ error: 'Couldn’t confirm you’re human. Wait a second, then submit again.' }, { status: 403 });
 
   const c = challengeBySlug(clean(form.get('challenge'), 80));
   if (!c) return NextResponse.json({ error: 'Unknown challenge' }, { status: 400 });

@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, ArrowUpRight, Check, Copy, ShareNetwork } from '@phosphor-icons/react';
 import { ease, up } from '../motion';
 import { CHALLENGES, isOpen, type Challenge } from '@/lib/challenges';
+import { Turnstile } from './Turnstile';
 
 const wrap = 'mx-auto max-w-[1280px] px-6 md:px-16';
 const muted = 'text-black/50 dark:text-[#8A8F98]';
@@ -117,6 +118,8 @@ function SubmitForm({ c }: { c: Challenge }) {
   const lk = kind(live);
   const rp = repoOf(repo);
 
+  const [tries, setTries] = useState(0);
+
   async function submit(e?: FormEvent<HTMLFormElement>) {
     e?.preventDefault();
     if (!form.current || state === 'sending') return;
@@ -132,6 +135,7 @@ function SubmitForm({ c }: { c: Challenge }) {
       setState('idle');
     } catch (x) {
       setErr(x instanceof Error ? x.message : 'Something went wrong.');
+      setTries((n) => n + 1);
       setState('error');
     }
   }
@@ -221,6 +225,8 @@ function SubmitForm({ c }: { c: Challenge }) {
           </motion.p>
         )}
       </AnimatePresence>
+
+      <Turnstile resetKey={tries} />
 
       <button type="submit" disabled={!open || state === 'sending'} className="group mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-black px-6 py-4 text-[15px] font-medium text-white transition-transform active:scale-[.98] disabled:opacity-50 dark:bg-white dark:text-black">
         {state === 'sending' ? 'Shipping' : open ? 'Ship it' : 'Submissions closed'}

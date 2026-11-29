@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { cookies, headers } from 'next/headers';
 import { checkBotId } from 'botid/server';
 import { dbReady, toggleVote } from '@/lib/challengeDb';
+import { isHuman } from '@/lib/turnstile';
 
 // Layers against vote scripts: real browser (BotID), Bangladesh IP, one vote per browser cookie and per IP, rate caps in the database.
 // ponytail: no login. Add Google sign in to vote if scripts get past this.
@@ -17,6 +18,7 @@ export async function POST(req: Request) {
   if ((await checkBotId({ advancedOptions: { checkLevel: 'basic' } })).isBot) return NextResponse.json({ error: 'Couldn’t verify your browser. Refresh the page and try again.' }, { status: 403 });
 
   const jar = await cookies();
+  if (!isHuman(jar.get('ch_human')?.value)) return NextResponse.json({ error: 'Checking you’re human. Wait a second and tap again.' }, { status: 403 });
   let voter = jar.get('ch_voter')?.value;
   const fresh = !voter || !/^[0-9a-f-]{36}$/.test(voter);
   if (fresh) voter = crypto.randomUUID();

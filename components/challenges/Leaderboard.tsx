@@ -10,6 +10,7 @@ import { ease, up } from '../motion';
 import { challengeBySlug, isOpen } from '@/lib/challenges';
 import { kind, left, repoOf, useNow } from './Challenges';
 import type { PublicEntry } from '@/lib/challengeDb';
+import { Turnstile } from './Turnstile';
 
 const wrap = 'mx-auto max-w-[1280px] px-6 md:px-16';
 const muted = 'text-black/50 dark:text-[#8A8F98]';
@@ -294,6 +295,8 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
           </LayoutGroup>
         )}
       </div>
+
+      <Turnstile onToken={(token) => void fetch('/api/challenge/human', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token }) })} />
 
       <p className={`mt-8 text-[13px] leading-relaxed ${muted}`}>
         One vote per project per person. Votes help the judges see what people love; the Arohon team picks the winners, see the FAQ on the{' '}
