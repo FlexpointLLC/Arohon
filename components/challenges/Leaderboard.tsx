@@ -10,6 +10,13 @@ import { ease, up } from '../motion';
 import { challengeBySlug, isOpen } from '@/lib/challenges';
 import { kind, left, repoOf, useNow } from './Challenges';
 import type { PublicEntry } from '@/lib/challengeDb';
+
+const amber = 'border-amber-500/40 bg-amber-500/10 text-amber-600 dark:text-amber-400';
+const BADGES = {
+  suspicious: [Warning, 'Suspicious votes', 'We removed fake votes from this project.', amber],
+  manipulation: [Warning, 'Vote manipulation', 'We caught vote manipulation on this project and took votes off.', 'border-red-500/40 bg-red-500/10 text-red-600 dark:text-red-400'],
+  monitoring: [Eye, 'Monitoring activity', "Unusual voting patterns. We are reviewing this project's votes.", 'border-sky-500/40 bg-sky-500/10 text-sky-600 dark:text-sky-400'],
+} as const;
 import { Turnstile } from './Turnstile';
 
 const wrap = 'mx-auto max-w-[1280px] px-6 md:px-16';
@@ -266,16 +273,14 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
                           {r.project}
                         </a>
                         {prize && <span className={`rounded-full border px-2 py-0.5 ${mono} text-[10px] ${line}`}>{c.prize} zone</span>}
-                        {r.flagged && (
-                          <span title="We removed fake votes from this project." className={`inline-flex items-center gap-1 rounded-full border border-amber-500/40 bg-amber-500/10 px-2 py-0.5 ${mono} text-[10px] text-amber-600 dark:text-amber-400`}>
-                            <Warning size={11} weight="fill" /> Suspicious votes
-                          </span>
-                        )}
-                        {r.watch && !r.flagged && (
-                          <span title="Unusual voting patterns. We are reviewing this project's votes." className={`inline-flex items-center gap-1 rounded-full border border-sky-500/40 bg-sky-500/10 px-2 py-0.5 ${mono} text-[10px] text-sky-600 dark:text-sky-400`}>
-                            <Eye size={11} weight="fill" /> Monitoring activity
-                          </span>
-                        )}
+                        {r.badge && (() => {
+                          const [Icon, label, tip, tone] = BADGES[r.badge];
+                          return (
+                            <span title={tip} className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 ${mono} text-[10px] ${tone}`}>
+                              <Icon size={11} weight="fill" /> {label}
+                            </span>
+                          );
+                        })()}
                       </div>
                       <p className={`mt-1.5 text-[15px] leading-relaxed ${muted}`}>{r.pitch}</p>
                       <div className={`mt-3 flex flex-wrap items-center gap-2 ${mono} text-[11px] ${muted}`}>

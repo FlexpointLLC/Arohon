@@ -21,8 +21,8 @@ async function sb<T>(path: string, init: RequestInit & { prefer?: string } = {})
 }
 
 /** what the public board may see: no email, phone or note */
-export type PublicEntry = { id: string; project: string; pitch: string; live_url: string; repo_url: string; name: string; team: string | null; votes: number; created_at: string; flagged?: boolean; watch?: boolean };
-const PUBLIC = 'id,project,pitch,live_url,repo_url,name,team,votes,created_at,flagged,watch';
+export type PublicEntry = { id: string; project: string; pitch: string; live_url: string; repo_url: string; name: string; team: string | null; votes: number; created_at: string; badge?: 'suspicious' | 'monitoring' | 'manipulation' | null };
+const PUBLIC = 'id,project,pitch,live_url,repo_url,name,team,votes,created_at,badge';
 
 export const listEntries = (challenge: string) =>
   sb<PublicEntry[]>(`challenge_entries?select=${PUBLIC}&challenge=eq.${encodeURIComponent(challenge)}&hidden=is.false&order=votes.desc,created_at.asc&limit=500`);
