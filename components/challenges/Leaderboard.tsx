@@ -252,6 +252,36 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
           <p className={`py-16 text-center text-[15px] ${muted}`}>No project matches “{q}”.</p>
         ) : (
           <LayoutGroup>
+            {/* ponytail: one hardcoded listing; move to the database if more partners come */}
+            <a
+              href="https://www.shipbid.store/"
+              target="_blank"
+              rel="noopener sponsored"
+              className="card-shine group relative my-6 block overflow-hidden rounded-2xl border border-violet-500/25 bg-[radial-gradient(120%_140%_at_0%_0%,rgba(139,92,246,.16),transparent_55%),radial-gradient(90%_120%_at_100%_100%,rgba(236,72,153,.10),transparent_60%)] p-6 transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-violet-500/50 sm:p-8"
+            >
+              <span aria-hidden className="ribbon">Featured</span>
+              <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+                <div className="min-w-0 pr-16 sm:pr-0">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+                    <span className="text-[24px] font-semibold tracking-[-0.02em] sm:text-[28px]">Shipbid</span>
+                    <span className={`rounded-full border border-violet-500/40 bg-violet-500/10 px-2 py-0.5 text-[12px] font-semibold text-violet-600 dark:text-violet-300`}>Sell your product</span>
+                  </div>
+                  <p className={`mt-2 max-w-xl text-[15px] leading-relaxed ${muted}`}>Sell your software to clients in the USA. Put your SaaS, AI tool or app in front of buyers ready to pay in dollars.</p>
+                  <div className={`mt-4 flex flex-wrap items-center gap-2 text-[13px] font-semibold ${muted}`}>
+                    <span className="mr-1">Get paid with</span>
+                    {[['bkash.png', 'bKash'], ['wise.svg', 'Wise'], ['payoneer.svg', 'Payoneer']].map(([f, n]) => (
+                      <span key={n} className={`inline-flex items-center gap-1.5 rounded-full border bg-white/60 px-2.5 py-1 text-black/80 dark:bg-white/5 dark:text-white/80 ${line}`}>
+                        <img src={`/brands/${f}`} alt="" width={14} height={14} className="h-3.5 w-3.5 object-contain" />
+                        {n}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+                <span className="inline-flex shrink-0 items-center gap-2 self-start rounded-full bg-black px-5 py-2.5 text-[14px] font-semibold text-white dark:bg-white dark:text-black sm:self-center">
+                  List your product <ArrowUpRight size={15} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                </span>
+              </div>
+            </a>
             <ol>
               {shown.map((r) => {
                 const n = rank.get(r.id)!;
