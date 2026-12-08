@@ -72,8 +72,8 @@ Heading out is often harder than arriving, because you have a fixed departure ti
 
 - [Arohon airport rides](https://arohon.co/services/airport)
 - [Book a ride](https://arohon.co/ride)
-- [Dhaka Airport Pickup Guide](https://blogs.arohon.co/dhaka-airport-pickup)
-- [Early Morning Flight From Dhaka Airport](https://blogs.arohon.co/early-morning-flight-dhaka-airport)
+- [Dhaka Airport Pickup Guide](https://arohon.co/blog/dhaka-airport-pickup)
+- [Early Morning Flight From Dhaka Airport](https://arohon.co/blog/early-morning-flight-dhaka-airport)
 
 ## Frequently asked questions
 

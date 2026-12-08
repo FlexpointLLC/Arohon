@@ -93,8 +93,8 @@ Rides on Arohon are paid in cash to the driver, so keep the right amount ready t
 
 - [Safety on Arohon](https://arohon.co/safety)
 - [Book a ride](https://arohon.co/ride)
-- [Safe Rides for Women in Dhaka, a Practical Checklist](https://blogs.arohon.co/safe-ride-for-women-dhaka)
-- [Driver Keeps Cancelling? Why It Happens and How to Avoid It](https://blogs.arohon.co/driver-cancels-ride-what-to-do)
+- [Safe Rides for Women in Dhaka, a Practical Checklist](https://arohon.co/blog/safe-ride-for-women-dhaka)
+- [Driver Keeps Cancelling? Why It Happens and How to Avoid It](https://arohon.co/blog/driver-cancels-ride-what-to-do)
 
 ## Frequently asked questions
 

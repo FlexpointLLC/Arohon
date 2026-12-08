@@ -118,8 +118,8 @@ If you want one app for everything, from a quick bike to a family trip to Cox's 
 
 - [Book a ride](https://arohon.co/ride)
 - [Drive with Arohon](https://arohon.co/driver)
-- [Pathao vs Uber vs inDrive vs Arohon: Which Ride App Is Best in Dhaka?](https://blogs.arohon.co/pathao-vs-uber-vs-indrive)
-- [The Growth of Ride Sharing in Bangladesh: 2016 to 2026, and What Comes Next](https://blogs.arohon.co/ride-sharing-growth-bangladesh)
+- [Pathao vs Uber vs inDrive vs Arohon: Which Ride App Is Best in Dhaka?](https://arohon.co/blog/pathao-vs-uber-vs-indrive)
+- [The Growth of Ride Sharing in Bangladesh: 2016 to 2026, and What Comes Next](https://arohon.co/blog/ride-sharing-growth-bangladesh)
 
 ## Frequently asked questions
 

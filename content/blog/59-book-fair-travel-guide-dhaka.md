@@ -39,7 +39,7 @@ Bring a strong cloth bag, water and small notes. Keep your phone in a front pock
 ## Keep reading
 
 - [Book a ride](https://arohon.co/ride)
-- [Metro Rail or Ride Sharing in Dhaka? Cost and Time Compared](https://blogs.arohon.co/metro-rail-vs-ride-sharing-dhaka)
+- [Metro Rail or Ride Sharing in Dhaka? Cost and Time Compared](https://arohon.co/blog/metro-rail-vs-ride-sharing-dhaka)
 
 ## Frequently asked questions
 

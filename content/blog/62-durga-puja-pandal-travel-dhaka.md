@@ -44,7 +44,7 @@ Immersion processions close roads, mainly towards the river. Travel early or wai
 ## Keep reading
 
 - [Rent a car with driver](https://arohon.co/services/rental)
-- [Rent a Car in Dhaka with Driver: Hourly, Daily and Monthly Guide](https://blogs.arohon.co/rent-a-car-dhaka-with-driver)
+- [Rent a Car in Dhaka with Driver: Hourly, Daily and Monthly Guide](https://arohon.co/blog/rent-a-car-dhaka-with-driver)
 
 ## Frequently asked questions
 

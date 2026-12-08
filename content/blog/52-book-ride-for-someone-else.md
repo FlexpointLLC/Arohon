@@ -41,7 +41,7 @@ Guests do not know local landmarks. Pick a clear meeting point, such as a hotel 
 ## Keep reading
 
 - [Book a ride](https://arohon.co/ride)
-- [Taking Elderly Parents to Hospital in Dhaka](https://blogs.arohon.co/hospital-trip-elderly-parents-dhaka)
+- [Taking Elderly Parents to Hospital in Dhaka](https://arohon.co/blog/hospital-trip-elderly-parents-dhaka)
 
 ## Frequently asked questions
 

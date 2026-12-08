@@ -11,9 +11,9 @@ import { PromoCard } from '@/components/home/PromoCard';
 export const revalidate = 60; // Revalidate so new blog posts appear on homepage
 
 export const metadata = {
-  title: { absolute: 'Arohon | Book a Ride in Bangladesh, Dhaka, Sylhet, 64 Districts' },
+  title: { absolute: 'Arohon: Ride Sharing App in Bangladesh | Bike, CNG, Car' },
   description:
-    'Book a ride, plan your journey, or plan your trip in Bangladesh. Arohon ride sharing: Dhaka, Sylhet, 64 districts. Safe, affordable rides. One tap to ride.',
+    'Arohon is a ride sharing app in Bangladesh. Book a bike, CNG, car, micro or Hiace in Dhaka, Sylhet and 64 districts. See the fare first, ride with verified drivers.',
   alternates: { canonical: '/', languages: { 'x-default': '/', en: '/', bn: '/bn' } },
 };
 

@@ -80,8 +80,8 @@ On Arohon, the app shows the exact fare before you book, and there is no bargain
 
 - [Arohon vs Pathao](https://arohon.co/compare/arohon-vs-pathao)
 - [Book a ride on Arohon](https://arohon.co/ride)
-- [Bike Ride Fare per km in Dhaka](https://blogs.arohon.co/bike-fare-per-km-dhaka)
-- [CNG Fare in Dhaka](https://blogs.arohon.co/cng-fare-dhaka)
+- [Bike Ride Fare per km in Dhaka](https://arohon.co/blog/bike-fare-per-km-dhaka)
+- [CNG Fare in Dhaka](https://arohon.co/blog/cng-fare-dhaka)
 
 ## Frequently asked questions
 

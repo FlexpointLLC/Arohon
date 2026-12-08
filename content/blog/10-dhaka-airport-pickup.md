@@ -62,8 +62,8 @@ Book your Bangladesh rides before you pack, so a verified driver is waiting when
 ## Keep reading
 
 - [Airport rides](https://arohon.co/services/airport)
-- [Catching a 6 AM Flight from Dhaka, Timing Guide](https://blogs.arohon.co/early-morning-flight-dhaka-airport)
-- [Rent a Car in Dhaka with Driver: Hourly, Daily and Monthly Guide](https://blogs.arohon.co/rent-a-car-dhaka-with-driver)
+- [Catching a 6 AM Flight from Dhaka, Timing Guide](https://arohon.co/blog/early-morning-flight-dhaka-airport)
+- [Rent a Car in Dhaka with Driver: Hourly, Daily and Monthly Guide](https://arohon.co/blog/rent-a-car-dhaka-with-driver)
 
 ## FAQ
 

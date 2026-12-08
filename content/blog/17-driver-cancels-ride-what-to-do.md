@@ -81,8 +81,8 @@ Rides on Arohon are paid in cash to the driver.
 ## Keep reading
 
 - [Book a ride](https://arohon.co/ride)
-- [Getting a Ride When Dhaka Floods, Rain Day Guide](https://blogs.arohon.co/ride-in-rain-dhaka-waterlogging)
-- [How to Get Home Safely Late at Night in Dhaka](https://blogs.arohon.co/safe-ride-home-at-night-dhaka)
+- [Getting a Ride When Dhaka Floods, Rain Day Guide](https://arohon.co/blog/ride-in-rain-dhaka-waterlogging)
+- [How to Get Home Safely Late at Night in Dhaka](https://arohon.co/blog/safe-ride-home-at-night-dhaka)
 
 ## Frequently asked questions
 

@@ -64,8 +64,8 @@ If you get stuck, every step has a Help button, and our team can walk you throug
 ## Keep reading
 
 - [Drive with Arohon](https://arohon.co/driver)
-- [Ride Sharing Driver Income in Bangladesh: What You Really Keep in 2026](https://blogs.arohon.co/ride-sharing-driver-income-bangladesh)
-- [Earn Extra Income With Your Motorbike in Dhaka](https://blogs.arohon.co/earn-extra-income-motorbike-dhaka)
+- [Ride Sharing Driver Income in Bangladesh: What You Really Keep in 2026](https://arohon.co/blog/ride-sharing-driver-income-bangladesh)
+- [Earn Extra Income With Your Motorbike in Dhaka](https://arohon.co/blog/earn-extra-income-motorbike-dhaka)
 
 ## FAQ
 

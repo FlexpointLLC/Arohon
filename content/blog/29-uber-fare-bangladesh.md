@@ -50,7 +50,7 @@ Common triggers in Dhaka:
 3. **Eid and holidays**, when The Daily Star reported passenger complaints about surge fares in 2019
 4. **Big events**, cricket matches, concerts and fairs
 
-Read our full guide on [why ride fares jump at rush hour](https://blogs.arohon.co/surge-pricing-ride-apps-bangladesh).
+Read our full guide on [why ride fares jump at rush hour](https://arohon.co/blog/surge-pricing-ride-apps-bangladesh).
 
 ## How much of the fare goes to Uber
 
@@ -84,8 +84,8 @@ If surprises at the end of a trip bother you, Arohon shows the exact fare before
 
 - [Arohon vs Uber](https://arohon.co/compare/arohon-vs-uber)
 - [Book a ride on Arohon](https://arohon.co/ride)
-- [Cheapest Ride Sharing App in Bangladesh](https://blogs.arohon.co/cheapest-ride-sharing-app-bangladesh)
-- [Pathao vs Uber vs inDrive](https://blogs.arohon.co/pathao-vs-uber-vs-indrive)
+- [Cheapest Ride Sharing App in Bangladesh](https://arohon.co/blog/cheapest-ride-sharing-app-bangladesh)
+- [Pathao vs Uber vs inDrive](https://arohon.co/blog/pathao-vs-uber-vs-indrive)
 
 ## Frequently asked questions
 

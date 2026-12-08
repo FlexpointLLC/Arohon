@@ -72,8 +72,8 @@ For one person, a bike is almost always cheaper and faster. For two or three peo
 ## Keep reading
 
 - [Book a ride](https://arohon.co/ride)
-- [CNG Fare in Dhaka 2026: Meter Rate vs What You Really Pay](https://blogs.arohon.co/cng-fare-dhaka)
-- [Beat Dhaka Office Traffic, Times, Routes and Modes](https://blogs.arohon.co/beat-dhaka-office-traffic)
+- [CNG Fare in Dhaka 2026: Meter Rate vs What You Really Pay](https://arohon.co/blog/cng-fare-dhaka)
+- [Beat Dhaka Office Traffic, Times, Routes and Modes](https://arohon.co/blog/beat-dhaka-office-traffic)
 
 ## FAQ
 

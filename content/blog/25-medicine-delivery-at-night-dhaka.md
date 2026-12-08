@@ -92,8 +92,8 @@ When you order medicine or call a pharmacy at night, have these ready so nothing
 
 - [Food and medicine delivery](https://arohon.co/services/food)
 - [Ambulance booking](https://arohon.co/services/ambulance)
-- [Taking Elderly Parents to Hospital in Dhaka](https://blogs.arohon.co/hospital-trip-elderly-parents-dhaka)
-- [Ambulance Service in Dhaka: How to Book One Fast](https://blogs.arohon.co/ambulance-service-dhaka)
+- [Taking Elderly Parents to Hospital in Dhaka](https://arohon.co/blog/hospital-trip-elderly-parents-dhaka)
+- [Ambulance Service in Dhaka: How to Book One Fast](https://arohon.co/blog/ambulance-service-dhaka)
 
 ## Frequently asked questions
 

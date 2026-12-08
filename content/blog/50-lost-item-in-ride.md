@@ -39,7 +39,7 @@ Before you close the door, check the seat, the floor and your pockets.
 ## Keep reading
 
 - [Contact support](https://arohon.co/contact)
-- [Driver Keeps Cancelling? Why It Happens and How to Avoid It](https://blogs.arohon.co/driver-cancels-ride-what-to-do)
+- [Driver Keeps Cancelling? Why It Happens and How to Avoid It](https://arohon.co/blog/driver-cancels-ride-what-to-do)
 
 ## Frequently asked questions
 

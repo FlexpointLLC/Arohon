@@ -43,7 +43,7 @@ Afternoon is the worst time to find a ride near the events. Leave before the cro
 ## Keep reading
 
 - [Book a ride](https://arohon.co/ride)
-- [Beat Dhaka Office Traffic, Times, Routes and Modes](https://blogs.arohon.co/beat-dhaka-office-traffic)
+- [Beat Dhaka Office Traffic, Times, Routes and Modes](https://arohon.co/blog/beat-dhaka-office-traffic)
 
 ## Frequently asked questions
 

@@ -75,8 +75,8 @@ Whatever you pay with, the trip should feel safe. On Arohon, you see the driver'
 
 - [How payment works on Arohon](https://arohon.co/services/payment)
 - [Book a ride](https://arohon.co/ride)
-- [Cheapest Ride Sharing App in Bangladesh](https://blogs.arohon.co/cheapest-ride-sharing-app-bangladesh)
-- [How to Save Money on Ride Sharing in Dhaka](https://blogs.arohon.co/save-money-ride-sharing-dhaka)
+- [Cheapest Ride Sharing App in Bangladesh](https://arohon.co/blog/cheapest-ride-sharing-app-bangladesh)
+- [How to Save Money on Ride Sharing in Dhaka](https://arohon.co/blog/save-money-ride-sharing-dhaka)
 
 ## Frequently asked questions
 

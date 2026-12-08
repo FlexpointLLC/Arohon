@@ -78,8 +78,8 @@ If you are in Uttara, Mohakhali or Sayedabad and need a parcel to go out of the 
 
 - [Parcel delivery](https://arohon.co/services/parcel)
 - [Arohon for Business](https://arohon.co/services/business)
-- [Same Day Parcel Delivery in Dhaka: Options, Weights and Tips](https://blogs.arohon.co/parcel-delivery-dhaka)
-- [Moving House in Dhaka, a Stress Free Plan](https://blogs.arohon.co/moving-house-dhaka-pickup-truck)
+- [Same Day Parcel Delivery in Dhaka: Options, Weights and Tips](https://arohon.co/blog/parcel-delivery-dhaka)
+- [Moving House in Dhaka, a Stress Free Plan](https://arohon.co/blog/moving-house-dhaka-pickup-truck)
 
 ## Frequently asked questions
 

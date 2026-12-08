@@ -102,8 +102,8 @@ For the family, the car comes to roughly ৳3,750 per person, with door to door 
 
 - [Arohon rental](https://arohon.co/services/rental)
 - [Airport rides](https://arohon.co/services/airport)
-- [Dhaka to Chittagong Car Rent](https://blogs.arohon.co/dhaka-to-chittagong-car-rent)
-- [Eid Micro and Hiace Rent Share](https://blogs.arohon.co/eid-micro-hiace-rent-share)
+- [Dhaka to Chittagong Car Rent](https://arohon.co/blog/dhaka-to-chittagong-car-rent)
+- [Eid Micro and Hiace Rent Share](https://arohon.co/blog/eid-micro-hiace-rent-share)
 
 ## Frequently asked questions
 

@@ -45,7 +45,7 @@ Decide beforehand which car takes the elders home first. Late at night, they sho
 ## Keep reading
 
 - [Rent a car with driver](https://arohon.co/services/rental)
-- [Rent a Car in Dhaka with Driver: Hourly, Daily and Monthly Guide](https://blogs.arohon.co/rent-a-car-dhaka-with-driver)
+- [Rent a Car in Dhaka with Driver: Hourly, Daily and Monthly Guide](https://arohon.co/blog/rent-a-car-dhaka-with-driver)
 
 ## Frequently asked questions
 

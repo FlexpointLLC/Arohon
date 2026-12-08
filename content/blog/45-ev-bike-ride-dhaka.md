@@ -82,8 +82,8 @@ Electric bikes are quiet, which means pedestrians may not hear them coming. Driv
 
 - [Book an EV bike or any ride](https://arohon.co/ride)
 - [Drive with Arohon](https://arohon.co/driver)
-- [Bike Fare Per Km in Dhaka](https://blogs.arohon.co/bike-fare-per-km-dhaka)
-- [Best Bike Ride App in Dhaka](https://blogs.arohon.co/best-bike-ride-app-dhaka)
+- [Bike Fare Per Km in Dhaka](https://arohon.co/blog/bike-fare-per-km-dhaka)
+- [Best Bike Ride App in Dhaka](https://arohon.co/blog/best-bike-ride-app-dhaka)
 
 ## Frequently asked questions
 

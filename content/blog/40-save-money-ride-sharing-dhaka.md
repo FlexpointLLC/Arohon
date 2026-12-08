@@ -89,8 +89,8 @@ When an app takes a large cut from drivers, drivers are more likely to cancel sh
 
 - [Book a ride on Arohon](https://arohon.co/ride)
 - [Current promotions](https://arohon.co/promotion)
-- [Cheapest Ride Sharing App in Bangladesh](https://blogs.arohon.co/cheapest-ride-sharing-app-bangladesh)
-- [Beat Dhaka Office Traffic](https://blogs.arohon.co/beat-dhaka-office-traffic)
+- [Cheapest Ride Sharing App in Bangladesh](https://arohon.co/blog/cheapest-ride-sharing-app-bangladesh)
+- [Beat Dhaka Office Traffic](https://arohon.co/blog/beat-dhaka-office-traffic)
 
 ## Frequently asked questions
 

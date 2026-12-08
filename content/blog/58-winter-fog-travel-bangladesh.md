@@ -42,7 +42,7 @@ A shawl for older passengers, a power bank, regular medicines and some cash.
 ## Keep reading
 
 - [Rent a car with driver](https://arohon.co/services/rental)
-- [Catching a 6 AM Flight from Dhaka, Timing Guide](https://blogs.arohon.co/early-morning-flight-dhaka-airport)
+- [Catching a 6 AM Flight from Dhaka, Timing Guide](https://arohon.co/blog/early-morning-flight-dhaka-airport)
 
 ## Frequently asked questions
 

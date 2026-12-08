@@ -76,8 +76,8 @@ Rides are paid in **cash** by the rider at the end of the trip, so you have your
 ## Keep reading
 
 - [Drive with Arohon](https://arohon.co/driver)
-- [How to Become a Ride Sharing Driver in Bangladesh: Documents and Steps](https://blogs.arohon.co/become-ride-sharing-driver-bangladesh)
-- [Earn Extra Income With Your Motorbike in Dhaka](https://blogs.arohon.co/earn-extra-income-motorbike-dhaka)
+- [How to Become a Ride Sharing Driver in Bangladesh: Documents and Steps](https://arohon.co/blog/become-ride-sharing-driver-bangladesh)
+- [Earn Extra Income With Your Motorbike in Dhaka](https://arohon.co/blog/earn-extra-income-motorbike-dhaka)
 
 ## FAQ
 

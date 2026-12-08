@@ -1,5 +1,5 @@
 export const SITE_URL = 'https://arohon.co';
-export const BLOG_URL = 'https://blogs.arohon.co';
+export const BLOG_URL = 'https://arohon.co/blog';
 
 export const ORGANIZATION_JSON_LD = {
   '@context': 'https://schema.org',
@@ -21,7 +21,7 @@ export const ORGANIZATION_JSON_LD = {
 export const WEBSITE_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  name: 'Arohon - Ride Sharing in Bangladesh',
+  name: 'Arohon',
   url: SITE_URL,
   description:
     'Book a ride in Bangladesh. Plan your trip, journey, or commute with Arohon. Safe, affordable rides across Dhaka, Sylhet, and nationwide. Ride sharing made simple.',

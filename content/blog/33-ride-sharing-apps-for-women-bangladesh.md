@@ -64,7 +64,7 @@ Arohon shows the driver's name, photo and plate before pickup and lets you share
 
 ## Bike, CNG or car for women at night?
 
-A bike is fast and cheap, but it puts you very close to the rider and offers little protection in rain. A CNG gives you a closed seat and a lockable door on most vehicles. A car gives the most privacy and comfort. Late at night, many women choose a car or CNG over a bike for that reason, even if it costs a little more. Read our guide on [getting home safely at night in Dhaka](https://blogs.arohon.co/safe-ride-home-at-night-dhaka) for more on this.
+A bike is fast and cheap, but it puts you very close to the rider and offers little protection in rain. A CNG gives you a closed seat and a lockable door on most vehicles. A car gives the most privacy and comfort. Late at night, many women choose a car or CNG over a bike for that reason, even if it costs a little more. Read our guide on [getting home safely at night in Dhaka](https://arohon.co/blog/safe-ride-home-at-night-dhaka) for more on this.
 
 ## The honest picture in 2026
 
@@ -74,8 +74,8 @@ Women only ride sharing in Bangladesh is still small. The idea is popular, but t
 
 - [Arohon safety features](https://arohon.co/safety)
 - [Book a ride with Arohon](https://arohon.co/ride)
-- [Safe Ride for Women in Dhaka](https://blogs.arohon.co/safe-ride-for-women-dhaka)
-- [Safe Ride Home at Night in Dhaka](https://blogs.arohon.co/safe-ride-home-at-night-dhaka)
+- [Safe Ride for Women in Dhaka](https://arohon.co/blog/safe-ride-for-women-dhaka)
+- [Safe Ride Home at Night in Dhaka](https://arohon.co/blog/safe-ride-home-at-night-dhaka)
 
 ## Frequently asked questions
 

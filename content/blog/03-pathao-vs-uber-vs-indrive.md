@@ -63,8 +63,8 @@ There is no single perfect app for everyone, but if you want one app you can use
 
 - [Book a ride](https://arohon.co/ride)
 - [Drive with Arohon](https://arohon.co/driver)
-- [Top 10 Ride Sharing and Travel Apps in Bangladesh (2026)](https://blogs.arohon.co/top-ride-sharing-apps-bangladesh)
-- [Bike Ride Fare per km in Dhaka: 2026 Price Guide](https://blogs.arohon.co/bike-fare-per-km-dhaka)
+- [Top 10 Ride Sharing and Travel Apps in Bangladesh (2026)](https://arohon.co/blog/top-ride-sharing-apps-bangladesh)
+- [Bike Ride Fare per km in Dhaka: 2026 Price Guide](https://arohon.co/blog/bike-fare-per-km-dhaka)
 
 ## FAQ
 

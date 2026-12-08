@@ -47,10 +47,10 @@ The Ride Sharing Service Policy 2017 says ride share fares may not be higher tha
 4. **Pick a smaller vehicle.** A bike or CNG has more supply than cars at rush hour.
 5. **Compare apps.** One app may be surging while another is not.
 6. **Share a ride.** Three colleagues in one car split any surge.
-7. **Plan around rain.** Read our guide to [riding in rain and waterlogging](https://blogs.arohon.co/ride-in-rain-dhaka-waterlogging).
+7. **Plan around rain.** Read our guide to [riding in rain and waterlogging](https://arohon.co/blog/ride-in-rain-dhaka-waterlogging).
 8. **Book early for airport and Eid trips.** Do not leave it to the last minute.
 
-For more on office commutes, see [how to beat Dhaka office traffic](https://blogs.arohon.co/beat-dhaka-office-traffic).
+For more on office commutes, see [how to beat Dhaka office traffic](https://arohon.co/blog/beat-dhaka-office-traffic).
 
 ## Surge vs bidding vs fixed fares
 
@@ -74,8 +74,8 @@ On Arohon, the app shows the exact fare before you book, and there is no bargain
 
 - [Book a ride on Arohon](https://arohon.co/ride)
 - [Compare ride apps](https://arohon.co/compare)
-- [Uber Fare in Bangladesh](https://blogs.arohon.co/uber-fare-bangladesh)
-- [Driver Cancels Your Ride: What to Do](https://blogs.arohon.co/driver-cancels-ride-what-to-do)
+- [Uber Fare in Bangladesh](https://arohon.co/blog/uber-fare-bangladesh)
+- [Driver Cancels Your Ride: What to Do](https://arohon.co/blog/driver-cancels-ride-what-to-do)
 
 ## Frequently asked questions
 

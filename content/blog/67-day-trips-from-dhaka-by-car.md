@@ -40,7 +40,7 @@ Water, snacks, hats, a power bank, wet wipes and small notes. Take a bag for rub
 ## Keep reading
 
 - [Rent a car with driver](https://arohon.co/services/rental)
-- [Rent a Car in Dhaka with Driver: Hourly, Daily and Monthly Guide](https://blogs.arohon.co/rent-a-car-dhaka-with-driver)
+- [Rent a Car in Dhaka with Driver: Hourly, Daily and Monthly Guide](https://arohon.co/blog/rent-a-car-dhaka-with-driver)
 
 ## Frequently asked questions
 

@@ -9,7 +9,8 @@ import type { BlogPost } from '@/components/BlogSection';
 const portableTextComponents = {
   marks: {
     link: ({ value, children }: { value?: { href?: string }; children?: string }) => {
-      const href = value?.href ?? '#';
+      // older posts link to the retired blog subdomain
+      const href = (value?.href ?? '#').replace('https://blogs.arohon.co', BLOG_URL);
       const safe = typeof href === 'string' && uriLooksSafe(href);
       const external = safe && (href.startsWith('http://') || href.startsWith('https://'));
       const attrs = external ? ' target="_blank" rel="noopener noreferrer"' : '';
@@ -48,7 +49,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const url = `${BLOG_URL}/${slug}`;
   const images = [{ url: post.mainImage || `${SITE_URL}/hero.png`, width: 1200, height: 630, alt: post.title }];
   return {
-    metadataBase: new URL(BLOG_URL),
     title: { absolute: `${title} | Arohon Blog` },
     description,
     alternates: { canonical: url },
@@ -91,7 +91,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     toc.push({ id, text: inner.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"') });
     return `<h2 id="${id}">${inner}</h2>`;
   });
-  const hrefBase = process.env.NODE_ENV === 'development' ? '/blog' : '';
 
   const url = `${BLOG_URL}/${post.slug}`;
   const qa = faqs((post.body ?? []) as Block[]);
@@ -114,7 +113,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Arohon', item: SITE_URL },
-        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${BLOG_URL}/` },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: BLOG_URL },
         { '@type': 'ListItem', position: 3, name: post.title, item: url },
       ],
     },
@@ -124,7 +123,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   return (
     <main className="min-h-screen bg-[#FDFDFD] dark:bg-black">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, '\\u003c') }} />
-      <PostView post={post} html={html} toc={toc} url={`${BLOG_URL}/${post.slug}`} more={all.filter((p) => p.slug !== post.slug).slice(0, 3)} hrefBase={hrefBase} />
+      <PostView post={post} html={html} toc={toc} url={`${BLOG_URL}/${post.slug}`} more={all.filter((p) => p.slug !== post.slug).slice(0, 3)} hrefBase="/blog" />
     </main>
   );
 }

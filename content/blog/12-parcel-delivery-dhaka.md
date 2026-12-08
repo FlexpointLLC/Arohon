@@ -61,8 +61,8 @@ If you sell on Facebook or Instagram, Arohon can pick up orders from your shop a
 
 - [Parcel delivery](https://arohon.co/services/parcel)
 - [Arohon for Business](https://arohon.co/services/business)
-- [Sending a Parcel to Any District, Time and Cost Guide](https://blogs.arohon.co/send-parcel-to-other-district)
-- [Moving House in Dhaka, a Stress Free Plan](https://blogs.arohon.co/moving-house-dhaka-pickup-truck)
+- [Sending a Parcel to Any District, Time and Cost Guide](https://arohon.co/blog/send-parcel-to-other-district)
+- [Moving House in Dhaka, a Stress Free Plan](https://arohon.co/blog/moving-house-dhaka-pickup-truck)
 
 ## FAQ
 

@@ -12,7 +12,7 @@ Ask anyone in Dhaka about CNG auto rickshaws and you will hear the same story. T
 
 ## Why street CNG fares feel unfair
 
-Dhaka's CNGs are supposed to run on meter. The official rate set in 2015 was ৳40 for the first 2 km and ৳12 for each km after that. In practice, many drivers ignore the meter and quote a contract price. Our [CNG meter complaint guide](https://blogs.arohon.co/cng-meter-complaint-dhaka) covers how to report this, but most people simply want a fair price without a fight.
+Dhaka's CNGs are supposed to run on meter. The official rate set in 2015 was ৳40 for the first 2 km and ৳12 for each km after that. In practice, many drivers ignore the meter and quote a contract price. Our [CNG meter complaint guide](https://arohon.co/blog/cng-meter-complaint-dhaka) covers how to report this, but most people simply want a fair price without a fight.
 
 A Policy Research Institute estimate put a typical CNG trip in Dhaka at around ৳250. Street quotes often go well above the meter, especially during rain, rush hour and Eid.
 
@@ -54,7 +54,7 @@ No bargaining at the door, no "meter kharap" and no surprise at the end.
 
 Not always cheaper than the official meter, but usually cheaper than a street contract price, and always more predictable. The real saving is time and stress. You know the cost before you leave home.
 
-For a full breakdown of CNG prices, read our [CNG fare guide for Dhaka](https://blogs.arohon.co/cng-fare-dhaka).
+For a full breakdown of CNG prices, read our [CNG fare guide for Dhaka](https://arohon.co/blog/cng-fare-dhaka).
 
 ## When a CNG is the right choice
 
@@ -80,8 +80,8 @@ If you drive a CNG, app trips mean less time searching for passengers. On Arohon
 
 - [Book a CNG on Arohon](https://arohon.co/ride)
 - [All Arohon services](https://arohon.co/services)
-- [CNG Fare in Dhaka](https://blogs.arohon.co/cng-fare-dhaka)
-- [CNG Meter Complaint in Dhaka](https://blogs.arohon.co/cng-meter-complaint-dhaka)
+- [CNG Fare in Dhaka](https://arohon.co/blog/cng-fare-dhaka)
+- [CNG Meter Complaint in Dhaka](https://arohon.co/blog/cng-meter-complaint-dhaka)
 
 ## Frequently asked questions
 

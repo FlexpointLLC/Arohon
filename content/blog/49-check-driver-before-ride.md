@@ -35,7 +35,7 @@ Ask the driver to stop at a busy, well lit place. On Arohon, press and hold SOS 
 ## Keep reading
 
 - [Safety on Arohon](https://arohon.co/safety)
-- [How to Get Home Safely Late at Night in Dhaka](https://blogs.arohon.co/safe-ride-home-at-night-dhaka)
+- [How to Get Home Safely Late at Night in Dhaka](https://arohon.co/blog/safe-ride-home-at-night-dhaka)
 
 ## Frequently asked questions
 

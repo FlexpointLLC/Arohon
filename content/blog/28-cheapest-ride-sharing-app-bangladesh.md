@@ -62,7 +62,7 @@ A fixed upfront fare removes that guessing. You see the price, you book, and the
 
 Rate card apps raise prices when many people request rides and few drivers are online. Uber's own Dhaka blog explains that dynamic pricing may raise fares for a while, and that passengers see a notice in the app when this happens. Peak hours, rain and Eid are the usual triggers. On a surge evening, the app that was cheapest in the morning can be the most expensive.
 
-We cover this in depth in our guide to [surge pricing in Dhaka](https://blogs.arohon.co/surge-pricing-ride-apps-bangladesh).
+We cover this in depth in our guide to [surge pricing in Dhaka](https://arohon.co/blog/surge-pricing-ride-apps-bangladesh).
 
 ## Hidden costs that make a cheap fare expensive
 
@@ -93,8 +93,8 @@ Arohon is built for passengers who want a fair price they can see in advance.
 
 - [Book a ride on Arohon](https://arohon.co/ride)
 - [Compare Arohon with other apps](https://arohon.co/compare)
-- [Pathao vs Uber vs inDrive](https://blogs.arohon.co/pathao-vs-uber-vs-indrive)
-- [Bike Ride Fare per km in Dhaka](https://blogs.arohon.co/bike-fare-per-km-dhaka)
+- [Pathao vs Uber vs inDrive](https://arohon.co/blog/pathao-vs-uber-vs-indrive)
+- [Bike Ride Fare per km in Dhaka](https://arohon.co/blog/bike-fare-per-km-dhaka)
 
 ## Frequently asked questions
 

@@ -32,7 +32,7 @@ No app publishes a current, official Dhaka bike rate card that we could confirm 
 | inDrive | Passenger sets the offer | |
 | Arohon Bike | The app shows the exact fare before you book | |
 
-For a rough sense of trip cost, a Policy Research Institute estimate put a typical bike trip in Dhaka at under ৳150, compared with about ৳250 for a CNG and about ৳300 for a car. For more on bike prices, read our [bike fare per km guide](https://blogs.arohon.co/bike-fare-per-km-dhaka).
+For a rough sense of trip cost, a Policy Research Institute estimate put a typical bike trip in Dhaka at under ৳150, compared with about ৳250 for a CNG and about ৳300 for a car. For more on bike prices, read our [bike fare per km guide](https://arohon.co/blog/bike-fare-per-km-dhaka).
 
 ## The four apps compared
 
@@ -46,7 +46,7 @@ Uber added Moto in Bangladesh years ago and, according to a 2022 Daily Star repo
 
 ### inDrive
 
-inDrive lets you name your price. If you are patient and travel at off peak times, you may pay less. During rush hour, low offers are often ignored, and you may end up raising your price or waiting. Read our full [inDrive Bangladesh guide](https://blogs.arohon.co/indrive-bangladesh-guide).
+inDrive lets you name your price. If you are patient and travel at off peak times, you may pay less. During rush hour, low offers are often ignored, and you may end up raising your price or waiting. Read our full [inDrive Bangladesh guide](https://arohon.co/blog/indrive-bangladesh-guide).
 
 ### Arohon
 
@@ -71,7 +71,7 @@ Electric bikes are quiet, have no exhaust smoke and are becoming more common in 
 
 ## Which bike app is cheapest?
 
-There is no single winner. Fares change with demand, distance and time of day, and most apps do not publish their current rates. The simplest method is to check two apps before you book and compare the upfront price. Our [cheapest ride sharing app guide](https://blogs.arohon.co/cheapest-ride-sharing-app-bangladesh) explains how to compare fairly.
+There is no single winner. Fares change with demand, distance and time of day, and most apps do not publish their current rates. The simplest method is to check two apps before you book and compare the upfront price. Our [cheapest ride sharing app guide](https://arohon.co/blog/cheapest-ride-sharing-app-bangladesh) explains how to compare fairly.
 
 ## Tips for a better bike ride in Dhaka
 
@@ -85,8 +85,8 @@ There is no single winner. Fares change with demand, distance and time of day, a
 
 - [Book a bike ride on Arohon](https://arohon.co/ride)
 - [Compare Arohon with other apps](https://arohon.co/compare)
-- [Pathao vs Uber vs inDrive](https://blogs.arohon.co/pathao-vs-uber-vs-indrive)
-- [Bike Fare per km in Dhaka](https://blogs.arohon.co/bike-fare-per-km-dhaka)
+- [Pathao vs Uber vs inDrive](https://arohon.co/blog/pathao-vs-uber-vs-indrive)
+- [Bike Fare per km in Dhaka](https://arohon.co/blog/bike-fare-per-km-dhaka)
 
 ## Frequently asked questions
 

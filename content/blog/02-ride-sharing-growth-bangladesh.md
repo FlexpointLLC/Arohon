@@ -93,6 +93,6 @@ We are building it. Come along for the ride.
 
 - [Book a ride](https://arohon.co/ride)
 - [Drive with Arohon](https://arohon.co/driver)
-- [Top 10 Ride Sharing and Travel Apps in Bangladesh (2026)](https://blogs.arohon.co/top-ride-sharing-apps-bangladesh)
-- [Ride Sharing Driver Income in Bangladesh: What You Really Keep in 2026](https://blogs.arohon.co/ride-sharing-driver-income-bangladesh)
+- [Top 10 Ride Sharing and Travel Apps in Bangladesh (2026)](https://arohon.co/blog/top-ride-sharing-apps-bangladesh)
+- [Ride Sharing Driver Income in Bangladesh: What You Really Keep in 2026](https://arohon.co/blog/ride-sharing-driver-income-bangladesh)
 

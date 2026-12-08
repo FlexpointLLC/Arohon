@@ -42,7 +42,7 @@ Markets stay busy until late before Eid. Share your trip with family and walk to
 ## Keep reading
 
 - [Book a ride](https://arohon.co/ride)
-- [Why Ride Fares Jump at Rush Hour, and How to Avoid Surge](https://blogs.arohon.co/surge-pricing-ride-apps-bangladesh)
+- [Why Ride Fares Jump at Rush Hour, and How to Avoid Surge](https://arohon.co/blog/surge-pricing-ride-apps-bangladesh)
 
 ## Frequently asked questions
 

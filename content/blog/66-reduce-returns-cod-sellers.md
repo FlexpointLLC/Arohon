@@ -45,7 +45,7 @@ Publish a short return policy, and honour it.
 ## Keep reading
 
 - [Arohon for Business](https://arohon.co/services/business)
-- [Same Day Parcel Delivery in Dhaka: Options, Weights and Tips](https://blogs.arohon.co/parcel-delivery-dhaka)
+- [Same Day Parcel Delivery in Dhaka: Options, Weights and Tips](https://arohon.co/blog/parcel-delivery-dhaka)
 
 ## Frequently asked questions
 

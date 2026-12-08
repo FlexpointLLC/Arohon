@@ -43,7 +43,7 @@ Arohon for Business offers monthly or weekly hire with the same driver and every
 ## Keep reading
 
 - [Arohon for Business](https://arohon.co/services/business)
-- [Beat Dhaka Office Traffic, Times, Routes and Modes](https://blogs.arohon.co/beat-dhaka-office-traffic)
+- [Beat Dhaka Office Traffic, Times, Routes and Modes](https://arohon.co/blog/beat-dhaka-office-traffic)
 
 ## Frequently asked questions
 

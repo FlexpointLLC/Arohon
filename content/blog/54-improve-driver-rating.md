@@ -39,7 +39,7 @@ Think through that trip honestly, change one thing, and move on. If a passenger 
 ## Keep reading
 
 - [Drive with Arohon](https://arohon.co/driver)
-- [Best Ride Sharing App for Drivers in Bangladesh (Lowest Commission)](https://blogs.arohon.co/best-ride-sharing-app-for-drivers-bangladesh)
+- [Best Ride Sharing App for Drivers in Bangladesh (Lowest Commission)](https://arohon.co/blog/best-ride-sharing-app-for-drivers-bangladesh)
 
 ## Frequently asked questions
 

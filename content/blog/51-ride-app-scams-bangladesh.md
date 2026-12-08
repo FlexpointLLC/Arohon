@@ -39,7 +39,7 @@ A fake SMS says money reached your wallet, then someone begs you to send it back
 ## Keep reading
 
 - [Safety on Arohon](https://arohon.co/safety)
-- [Paying for Rides in Bangladesh: Cash, bKash, Nagad or Card?](https://blogs.arohon.co/ride-app-payment-cash-bkash)
+- [Paying for Rides in Bangladesh: Cash, bKash, Nagad or Card?](https://arohon.co/blog/ride-app-payment-cash-bkash)
 
 ## Frequently asked questions
 

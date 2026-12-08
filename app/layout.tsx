@@ -24,9 +24,9 @@ const bangla = Hind_Siliguri({
   variable: '--font-bangla',
 });
 
-const TITLE = 'Arohon | Book a Ride in Bangladesh, Dhaka, Sylhet, 64 Districts';
+const TITLE = 'Arohon: Ride Sharing App in Bangladesh | Bike, CNG, Car';
 const DESCRIPTION =
-  'Book a ride in Bangladesh. Plan your journey, trip, or commute with Arohon. Safe ride sharing across Dhaka, Sylhet & 64 districts. One tap to ride. Verified drivers, live tracking.';
+  'Arohon is a ride sharing app in Bangladesh. Book a bike, CNG, car, micro or Hiace in Dhaka, Sylhet and 64 districts. See the fare first, ride with verified drivers.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

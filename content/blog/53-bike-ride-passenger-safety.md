@@ -44,7 +44,7 @@ Phones get snatched from bike passengers in slow traffic. Check the map before y
 ## Keep reading
 
 - [Safety on Arohon](https://arohon.co/safety)
-- [Best Bike Ride App in Dhaka: 2026 Comparison](https://blogs.arohon.co/best-bike-ride-app-dhaka)
+- [Best Bike Ride App in Dhaka: 2026 Comparison](https://arohon.co/blog/best-bike-ride-app-dhaka)
 
 ## Frequently asked questions
 

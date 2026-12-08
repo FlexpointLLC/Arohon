@@ -43,7 +43,7 @@ One lost day costs less than one fall.
 ## Keep reading
 
 - [Drive with Arohon](https://arohon.co/driver)
-- [Earn Extra Income With Your Motorbike in Dhaka](https://blogs.arohon.co/earn-extra-income-motorbike-dhaka)
+- [Earn Extra Income With Your Motorbike in Dhaka](https://arohon.co/blog/earn-extra-income-motorbike-dhaka)
 
 ## Frequently asked questions
 

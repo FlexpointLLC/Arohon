@@ -63,8 +63,8 @@ For multi day trips, hire a car and driver through **Arohon Rental**. Post your 
 ## Keep reading
 
 - [Rent a car with driver](https://arohon.co/services/rental)
-- [Rent a Car in Dhaka with Driver: Hourly, Daily and Monthly Guide](https://blogs.arohon.co/rent-a-car-dhaka-with-driver)
-- [Sharing a Micro or Hiace Home for Eid, How to Split the Cost](https://blogs.arohon.co/eid-micro-hiace-rent-share)
+- [Rent a Car in Dhaka with Driver: Hourly, Daily and Monthly Guide](https://arohon.co/blog/rent-a-car-dhaka-with-driver)
+- [Sharing a Micro or Hiace Home for Eid, How to Split the Cost](https://arohon.co/blog/eid-micro-hiace-rent-share)
 
 ## FAQ
 

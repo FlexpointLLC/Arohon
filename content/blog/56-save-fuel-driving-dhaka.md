@@ -43,7 +43,7 @@ On Arohon you pay a flat 2% plus a à§³3 safety charge and a booking fee. On a à§
 ## Keep reading
 
 - [Drive with Arohon](https://arohon.co/driver)
-- [Ride Sharing Driver Income in Bangladesh: What You Really Keep in 2026](https://blogs.arohon.co/ride-sharing-driver-income-bangladesh)
+- [Ride Sharing Driver Income in Bangladesh: What You Really Keep in 2026](https://arohon.co/blog/ride-sharing-driver-income-bangladesh)
 
 ## Frequently asked questions
 

@@ -57,7 +57,7 @@ inDrive shows the driver's details and vehicle before you accept and has in app 
 4. **Agree the fare in the app**, never change it in cash at the end.
 5. **Avoid unlit, empty pickup points** at night.
 
-Read more in our guides to a [safe ride home at night](https://blogs.arohon.co/safe-ride-home-at-night-dhaka) and a [safe ride for women in Dhaka](https://blogs.arohon.co/safe-ride-for-women-dhaka).
+Read more in our guides to a [safe ride home at night](https://arohon.co/blog/safe-ride-home-at-night-dhaka) and a [safe ride for women in Dhaka](https://arohon.co/blog/safe-ride-for-women-dhaka).
 
 ## inDrive vs Pathao
 
@@ -79,8 +79,8 @@ Bidding gives control but asks you to negotiate on every trip. A fixed upfront f
 
 - [Arohon vs inDrive](https://arohon.co/compare/arohon-vs-indrive)
 - [Safety on Arohon](https://arohon.co/safety)
-- [Pathao vs Uber vs inDrive](https://blogs.arohon.co/pathao-vs-uber-vs-indrive)
-- [Cheapest Ride Sharing App in Bangladesh](https://blogs.arohon.co/cheapest-ride-sharing-app-bangladesh)
+- [Pathao vs Uber vs inDrive](https://arohon.co/blog/pathao-vs-uber-vs-indrive)
+- [Cheapest Ride Sharing App in Bangladesh](https://arohon.co/blog/cheapest-ride-sharing-app-bangladesh)
 
 ## Frequently asked questions
 

@@ -40,7 +40,7 @@ Share your working hours with family and agree on a time you will call.
 ## Keep reading
 
 - [Drive with Arohon](https://arohon.co/driver)
-- [How to Get Home Safely Late at Night in Dhaka](https://blogs.arohon.co/safe-ride-home-at-night-dhaka)
+- [How to Get Home Safely Late at Night in Dhaka](https://arohon.co/blog/safe-ride-home-at-night-dhaka)
 
 ## Frequently asked questions
 

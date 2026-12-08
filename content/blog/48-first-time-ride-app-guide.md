@@ -39,7 +39,7 @@ Match the plate, the photo and the name before you get in. At the end, pay the f
 ## Keep reading
 
 - [Book a ride](https://arohon.co/ride)
-- [12 Ways to Save Money on Rides in Dhaka](https://blogs.arohon.co/save-money-ride-sharing-dhaka)
+- [12 Ways to Save Money on Rides in Dhaka](https://arohon.co/blog/save-money-ride-sharing-dhaka)
 
 ## Frequently asked questions
 

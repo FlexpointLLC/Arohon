@@ -82,8 +82,8 @@ Arohon makes group travel for Eid simpler. Choose car, micro or Hiace, send your
 ## Keep reading
 
 - [Rent a car with driver](https://arohon.co/services/rental)
-- [Eid Bus Tickets Sold Out? 5 Ways to Get Home](https://blogs.arohon.co/eid-bus-ticket-sold-out)
-- [Dhaka to Chittagong Car Rent: 2026 Price List (Car, Micro, Hiace)](https://blogs.arohon.co/dhaka-to-chittagong-car-rent)
+- [Eid Bus Tickets Sold Out? 5 Ways to Get Home](https://arohon.co/blog/eid-bus-ticket-sold-out)
+- [Dhaka to Chittagong Car Rent: 2026 Price List (Car, Micro, Hiace)](https://arohon.co/blog/dhaka-to-chittagong-car-rent)
 
 ## Frequently asked questions
 

@@ -70,8 +70,8 @@ Arohon is built for exactly this kind of trip. For the journey back, request an 
 
 - [Rent a car with driver](https://arohon.co/services/rental)
 - [Food and medicine delivery](https://arohon.co/services/food)
-- [Eid Bus Tickets Sold Out? 5 Ways to Get Home](https://blogs.arohon.co/eid-bus-ticket-sold-out)
-- [Sharing a Micro or Hiace Home for Eid, How to Split the Cost](https://blogs.arohon.co/eid-micro-hiace-rent-share)
+- [Eid Bus Tickets Sold Out? 5 Ways to Get Home](https://arohon.co/blog/eid-bus-ticket-sold-out)
+- [Sharing a Micro or Hiace Home for Eid, How to Split the Cost](https://arohon.co/blog/eid-micro-hiace-rent-share)
 
 ## Frequently asked questions
 

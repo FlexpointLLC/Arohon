@@ -81,8 +81,8 @@ Arohon lets you book the right vehicle for the situation. For check ups and test
 
 - [Ambulance booking](https://arohon.co/services/ambulance)
 - [Book a ride](https://arohon.co/ride)
-- [Ambulance Service in Dhaka: How to Book One Fast](https://blogs.arohon.co/ambulance-service-dhaka)
-- [Need Medicine Late at Night in Dhaka? Your Options](https://blogs.arohon.co/medicine-delivery-at-night-dhaka)
+- [Ambulance Service in Dhaka: How to Book One Fast](https://arohon.co/blog/ambulance-service-dhaka)
+- [Need Medicine Late at Night in Dhaka? Your Options](https://arohon.co/blog/medicine-delivery-at-night-dhaka)
 
 ## Frequently asked questions
 

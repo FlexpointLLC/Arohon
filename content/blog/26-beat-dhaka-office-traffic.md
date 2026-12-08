@@ -84,8 +84,8 @@ When the jam is unavoidable, make the time count:
 
 - [Book a ride](https://arohon.co/ride)
 - [Arohon for Business](https://arohon.co/services/business)
-- [Bike Ride Fare per km in Dhaka: 2026 Price Guide](https://blogs.arohon.co/bike-fare-per-km-dhaka)
-- [Getting a Ride When Dhaka Floods, Rain Day Guide](https://blogs.arohon.co/ride-in-rain-dhaka-waterlogging)
+- [Bike Ride Fare per km in Dhaka: 2026 Price Guide](https://arohon.co/blog/bike-fare-per-km-dhaka)
+- [Getting a Ride When Dhaka Floods, Rain Day Guide](https://arohon.co/blog/ride-in-rain-dhaka-waterlogging)
 
 ## Frequently asked questions
 

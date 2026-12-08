@@ -48,7 +48,7 @@ CNGs are everywhere in Chattogram, but as in Dhaka, many drivers prefer a contra
 3. **Use an app where you can.** An app booking gives you a fixed fare and the driver's details.
 4. **Avoid the busiest stands.** Drivers at the railway station, bus terminals and the port area often quote higher.
 
-Our [CNG fare guide](https://blogs.arohon.co/cng-fare-dhaka) covers how meter fares work in Dhaka, which helps you judge prices anywhere.
+Our [CNG fare guide](https://arohon.co/blog/cng-fare-dhaka) covers how meter fares work in Dhaka, which helps you judge prices anywhere.
 
 ## Bike rides in Chittagong
 
@@ -56,7 +56,7 @@ Bikes are fast through traffic around Agrabad, Muradpur and 2 No Gate. The hills
 
 ## Dhaka to Chittagong by car
 
-Many people search for ride sharing in Chittagong because they are travelling between the two cities. A rental car with a driver is often the most comfortable way to do it, especially with family or luggage. On Arohon rental, drivers send offers and you pick by price, rating and car. Read our [Dhaka to Chittagong car rent guide](https://blogs.arohon.co/dhaka-to-chittagong-car-rent) for routes, timing and costs.
+Many people search for ride sharing in Chittagong because they are travelling between the two cities. A rental car with a driver is often the most comfortable way to do it, especially with family or luggage. On Arohon rental, drivers send offers and you pick by price, rating and car. Read our [Dhaka to Chittagong car rent guide](https://arohon.co/blog/dhaka-to-chittagong-car-rent) for routes, timing and costs.
 
 ## Safety tips for any app in Chittagong
 
@@ -68,14 +68,14 @@ Many people search for ride sharing in Chittagong because they are travelling be
 
 ## For drivers in Chittagong
 
-If you drive a bike or car in Chattogram and want to keep more of each fare, check the Arohon driver app for your city. Arohon charges a flat 2% commission, a ৳3 safety charge and a booking fee of ৳5 to ৳20 depending on fare, so on a ৳100 trip the driver keeps ৳90. Our [driver income guide](https://blogs.arohon.co/ride-sharing-driver-income-bangladesh) compares what drivers keep on different apps.
+If you drive a bike or car in Chattogram and want to keep more of each fare, check the Arohon driver app for your city. Arohon charges a flat 2% commission, a ৳3 safety charge and a booking fee of ৳5 to ৳20 depending on fare, so on a ৳100 trip the driver keeps ৳90. Our [driver income guide](https://arohon.co/blog/ride-sharing-driver-income-bangladesh) compares what drivers keep on different apps.
 
 ## Keep reading
 
 - [Arohon cities](https://arohon.co/cities)
 - [Car rental with Arohon](https://arohon.co/services/rental)
-- [Dhaka to Chittagong Car Rent](https://blogs.arohon.co/dhaka-to-chittagong-car-rent)
-- [Top Ride Sharing Apps in Bangladesh](https://blogs.arohon.co/top-ride-sharing-apps-bangladesh)
+- [Dhaka to Chittagong Car Rent](https://arohon.co/blog/dhaka-to-chittagong-car-rent)
+- [Top Ride Sharing Apps in Bangladesh](https://arohon.co/blog/top-ride-sharing-apps-bangladesh)
 
 ## Frequently asked questions
 

@@ -88,8 +88,8 @@ Stations create steady short trips all day. If you ride a bike, waiting near a b
 
 - [Book a ride](https://arohon.co/ride)
 - [All Arohon services](https://arohon.co/services)
-- [Beat Dhaka Office Traffic](https://blogs.arohon.co/beat-dhaka-office-traffic)
-- [Bike Fare Per Km in Dhaka](https://blogs.arohon.co/bike-fare-per-km-dhaka)
+- [Beat Dhaka Office Traffic](https://arohon.co/blog/beat-dhaka-office-traffic)
+- [Bike Fare Per Km in Dhaka](https://arohon.co/blog/bike-fare-per-km-dhaka)
 
 ## Frequently asked questions
 

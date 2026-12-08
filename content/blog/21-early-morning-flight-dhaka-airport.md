@@ -79,8 +79,8 @@ Arohon offers airport rides to Shahjalal with the fare shown upfront before you 
 ## Keep reading
 
 - [Airport rides](https://arohon.co/services/airport)
-- [Dhaka Airport Pickup and Drop: How to Book a Car to Shahjalal](https://blogs.arohon.co/dhaka-airport-pickup)
-- [How to Get Home Safely Late at Night in Dhaka](https://blogs.arohon.co/safe-ride-home-at-night-dhaka)
+- [Dhaka Airport Pickup and Drop: How to Book a Car to Shahjalal](https://arohon.co/blog/dhaka-airport-pickup)
+- [How to Get Home Safely Late at Night in Dhaka](https://arohon.co/blog/safe-ride-home-at-night-dhaka)
 
 ## Frequently asked questions
 

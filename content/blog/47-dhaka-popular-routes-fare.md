@@ -84,8 +84,8 @@ On Arohon, you do not need to guess. **The fare is shown upfront before you book
 
 - [Book a ride with an upfront fare](https://arohon.co/ride)
 - [See all Arohon services](https://arohon.co/services)
-- [CNG Fare in Dhaka](https://blogs.arohon.co/cng-fare-dhaka)
-- [Bike Fare Per Km in Dhaka](https://blogs.arohon.co/bike-fare-per-km-dhaka)
+- [CNG Fare in Dhaka](https://arohon.co/blog/cng-fare-dhaka)
+- [Bike Fare Per Km in Dhaka](https://arohon.co/blog/bike-fare-per-km-dhaka)
 
 ## Frequently asked questions
 

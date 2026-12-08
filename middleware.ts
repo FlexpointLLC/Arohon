@@ -24,7 +24,6 @@ function bangladeshDefault(request: NextRequest, local: boolean) {
 
 const BLOG_HOST = 'blogs.arohon.co';
 const MAIN_HOST = 'arohon.co';
-const BLOG_ORIGIN = 'https://blogs.arohon.co';
 
 export function middleware(request: NextRequest) {
   const host = request.headers.get('host') ?? '';
@@ -36,36 +35,17 @@ export function middleware(request: NextRequest) {
     return bangladeshDefault(request, true) ?? NextResponse.next();
   }
 
-  // Blog subdomain: serve blog at root and /[slug]
+  // Retired blog subdomain: every URL moves to arohon.co/blog for good
   if (host === BLOG_HOST || host === `www.${BLOG_HOST}`) {
-    // Skip internal and static paths
-    if (pathname.startsWith('/_next') || pathname.startsWith('/api') || pathname.startsWith('/icon') || pathname === '/robots.txt') {
-      return NextResponse.next();
-    }
-    if (pathname === '/') {
-      return NextResponse.rewrite(new URL('/blog', request.url));
-    }
-    if (pathname === '/sitemap.xml') {
-      return NextResponse.rewrite(new URL('/blog-sitemap', request.url));
-    }
-    // Single segment → blog post (e.g. /my-post → /blog/my-post)
-    if (/^\/[^/]+$/.test(pathname)) {
-      return NextResponse.rewrite(new URL(`/blog${pathname}`, request.url));
-    }
-    return NextResponse.next();
+    // pages opened before the move still load their assets from here
+    if (pathname.startsWith('/_next') || pathname.startsWith('/api') || pathname.startsWith('/icon')) return NextResponse.next();
+    const to = pathname === '/sitemap.xml' || pathname === '/robots.txt' ? pathname : pathname === '/' ? '/blog' : /^\/[^/.]+\/?$/.test(pathname) && pathname !== '/blog' ? `/blog${pathname.replace(/\/$/, '')}` : pathname;
+    return NextResponse.redirect(`https://${MAIN_HOST}${to}${request.nextUrl.search}`, 308);
   }
 
-  // Main site: redirect /blog and /blog/[slug] to blogs.arohon.co
   if (host === MAIN_HOST || host === `www.${MAIN_HOST}`) {
     const geo = bangladeshDefault(request, false);
     if (geo) return geo;
-    if (pathname === '/blog' || pathname === '/blog/') {
-      return NextResponse.redirect(`${BLOG_ORIGIN}/`, 301);
-    }
-    const blogPostMatch = pathname.match(/^\/blog\/([^/]+)\/?$/);
-    if (blogPostMatch) {
-      return NextResponse.redirect(`${BLOG_ORIGIN}/${blogPostMatch[1]}`, 301);
-    }
   }
 
   return NextResponse.next();

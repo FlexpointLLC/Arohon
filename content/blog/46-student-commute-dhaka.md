@@ -87,8 +87,8 @@ If you own a motorbike, part time riding can pay for your own transport and more
 
 - [Book a ride](https://arohon.co/ride)
 - [Passengers earn with referrals](https://arohon.co/promotion)
-- [Metro Rail vs Ride Sharing in Dhaka](https://blogs.arohon.co/metro-rail-vs-ride-sharing-dhaka)
-- [Earn Extra Income With Your Motorbike in Dhaka](https://blogs.arohon.co/earn-extra-income-motorbike-dhaka)
+- [Metro Rail vs Ride Sharing in Dhaka](https://arohon.co/blog/metro-rail-vs-ride-sharing-dhaka)
+- [Earn Extra Income With Your Motorbike in Dhaka](https://arohon.co/blog/earn-extra-income-motorbike-dhaka)
 
 ## Frequently asked questions
 

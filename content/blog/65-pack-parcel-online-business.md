@@ -45,7 +45,7 @@ Run tape along every opening, twice along the bottom. Do not reuse a soft box fo
 ## Keep reading
 
 - [Parcel delivery](https://arohon.co/services/parcel)
-- [Sending a Parcel to Any District, Time and Cost Guide](https://blogs.arohon.co/send-parcel-to-other-district)
+- [Sending a Parcel to Any District, Time and Cost Guide](https://arohon.co/blog/send-parcel-to-other-district)
 
 ## Frequently asked questions
 

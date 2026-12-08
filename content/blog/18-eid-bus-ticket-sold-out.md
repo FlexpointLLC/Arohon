@@ -81,8 +81,8 @@ Need to send Eid gifts instead of carrying them? Arohon parcel delivery reaches 
 ## Keep reading
 
 - [Rent a car with driver](https://arohon.co/services/rental)
-- [Sharing a Micro or Hiace Home for Eid, How to Split the Cost](https://blogs.arohon.co/eid-micro-hiace-rent-share)
-- [Coming Back to Dhaka After Eid Without the Rush](https://blogs.arohon.co/return-to-dhaka-after-eid)
+- [Sharing a Micro or Hiace Home for Eid, How to Split the Cost](https://arohon.co/blog/eid-micro-hiace-rent-share)
+- [Coming Back to Dhaka After Eid Without the Rush](https://arohon.co/blog/return-to-dhaka-after-eid)
 
 ## Frequently asked questions
 

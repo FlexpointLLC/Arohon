@@ -68,8 +68,8 @@ These are similar to what a fair street negotiation would land on, but with no a
 ## Keep reading
 
 - [Book a ride](https://arohon.co/ride)
-- [CNG Won't Go by Meter? Your Rights and What to Do](https://blogs.arohon.co/cng-meter-complaint-dhaka)
-- [Bike Ride Fare per km in Dhaka: 2026 Price Guide](https://blogs.arohon.co/bike-fare-per-km-dhaka)
+- [CNG Won't Go by Meter? Your Rights and What to Do](https://arohon.co/blog/cng-meter-complaint-dhaka)
+- [Bike Ride Fare per km in Dhaka: 2026 Price Guide](https://arohon.co/blog/bike-fare-per-km-dhaka)
 
 ## FAQ
 

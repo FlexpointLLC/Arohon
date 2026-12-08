@@ -26,7 +26,7 @@ Ride apps in Bangladesh rarely publish a current rate card. These are the figure
 | inDrive | Passenger makes an offer | |
 | Arohon Car | The app shows the exact fare before you book | |
 
-Treat older numbers as history, not today's price. Surge or demand pricing can raise the fare at busy times on apps that use it. For more detail on Uber pricing, read our [Uber fare in Bangladesh guide](https://blogs.arohon.co/uber-fare-bangladesh).
+Treat older numbers as history, not today's price. Surge or demand pricing can raise the fare at busy times on apps that use it. For more detail on Uber pricing, read our [Uber fare in Bangladesh guide](https://arohon.co/blog/uber-fare-bangladesh).
 
 ## How each app prices a car ride
 
@@ -40,7 +40,7 @@ Pathao Car also uses a fixed fare shown before booking. Pathao is better known f
 
 ### inDrive
 
-On inDrive, you name your price and drivers respond. This can be the cheapest option at quiet times if you offer a fair but low price. At rush hour, drivers often ignore low offers, so you may wait or have to raise the fare. Our [inDrive guide](https://blogs.arohon.co/indrive-bangladesh-guide) explains how to bargain sensibly.
+On inDrive, you name your price and drivers respond. This can be the cheapest option at quiet times if you offer a fair but low price. At rush hour, drivers often ignore low offers, so you may wait or have to raise the fare. Our [inDrive guide](https://arohon.co/blog/indrive-bangladesh-guide) explains how to bargain sensibly.
 
 ### Arohon
 
@@ -73,8 +73,8 @@ A standard car is fine for most city trips. Car Plus is for when you want a bigg
 
 - [Book a car on Arohon](https://arohon.co/ride)
 - [Airport rides on Arohon](https://arohon.co/services/airport)
-- [Cheapest Ride Sharing App in Bangladesh](https://blogs.arohon.co/cheapest-ride-sharing-app-bangladesh)
-- [Rent a Car in Dhaka With Driver](https://blogs.arohon.co/rent-a-car-dhaka-with-driver)
+- [Cheapest Ride Sharing App in Bangladesh](https://arohon.co/blog/cheapest-ride-sharing-app-bangladesh)
+- [Rent a Car in Dhaka With Driver](https://arohon.co/blog/rent-a-car-dhaka-with-driver)
 
 ## Frequently asked questions
 

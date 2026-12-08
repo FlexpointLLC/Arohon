@@ -91,8 +91,8 @@ If you drive a bike or car in Sylhet, the commission you pay decides how much of
 
 - [Book a ride on Arohon](https://arohon.co/ride)
 - [Cities and coverage](https://arohon.co/cities)
-- [Bike Fare Per Km in Dhaka](https://blogs.arohon.co/bike-fare-per-km-dhaka)
-- [Ride Sharing in Chittagong](https://blogs.arohon.co/ride-sharing-chittagong)
+- [Bike Fare Per Km in Dhaka](https://arohon.co/blog/bike-fare-per-km-dhaka)
+- [Ride Sharing in Chittagong](https://arohon.co/blog/ride-sharing-chittagong)
 
 ## Frequently asked questions
 
