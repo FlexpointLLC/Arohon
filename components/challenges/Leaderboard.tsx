@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
-import { ArrowRight, ArrowUp, ArrowUpRight, GithubLogo, MagnifyingGlass, Warning, Eye } from '@phosphor-icons/react';
+import { ArrowRight, ArrowUp, ArrowUpRight, GithubLogo, MagnifyingGlass, Warning, Eye, Prohibit } from '@phosphor-icons/react';
 import { ease, up } from '../motion';
 import { challengeBySlug, isOpen } from '@/lib/challenges';
 import { kind, left, repoOf, useNow } from './Challenges';
@@ -14,6 +14,7 @@ import type { PublicEntry } from '@/lib/challengeDb';
 const amber = 'border-amber-500/40 bg-amber-500/10 text-amber-600 dark:text-amber-400';
 const BADGES = {
   suspicious: [Warning, 'Suspicious votes', 'We removed fake votes from this project.', amber],
+  spam: [Warning, 'Spam votes', 'We removed spam votes from this project. This does not mean its owner sent them.', amber],
   manipulation: [Warning, 'Vote manipulation', 'We caught vote manipulation on this project and took votes off.', 'border-red-500/40 bg-red-500/10 text-red-600 dark:text-red-400'],
   monitoring: [Eye, 'Monitoring activity', "Unusual voting patterns. We are reviewing this project's votes.", 'border-sky-500/40 bg-sky-500/10 text-sky-600 dark:text-sky-400'],
 } as const;
@@ -311,6 +312,11 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
                             </span>
                           );
                         })()}
+                        {r.paused && (
+                          <span title="Votes are closed for this project while we review them." className={`inline-flex items-center gap-1 rounded-full border border-red-500/40 bg-red-500/10 px-2 py-0.5 ${mono} text-[10px] text-red-600 dark:text-red-400`}>
+                            <Prohibit size={11} weight="bold" /> Voting suspended
+                          </span>
+                        )}
                       </div>
                       <p className={`mt-1.5 text-[15px] leading-relaxed ${muted}`}>{r.pitch}</p>
                       <div className={`mt-3 flex flex-wrap items-center gap-2 ${mono} text-[11px] ${muted}`}>
@@ -331,9 +337,11 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
                       type="button"
                       whileTap={{ scale: 0.92 }}
                       onClick={() => vote(r.id)}
+                      disabled={r.paused}
+                      title={r.paused ? 'Voting suspended, under review' : undefined}
                       aria-pressed={on}
-                      aria-label={`${on ? 'Remove vote for' : 'Vote for'} ${r.project}, ${r.votes} votes`}
-                      className={`flex min-w-[56px] flex-col items-center gap-1 rounded-xl border px-3 py-2.5 transition-colors ${on ? 'border-black bg-black text-white dark:border-white dark:bg-white dark:text-black' : `${line} hover:border-black/40 dark:hover:border-white/40`}`}
+                      aria-label={r.paused ? `Voting suspended for ${r.project}, ${r.votes} votes` : `${on ? 'Remove vote for' : 'Vote for'} ${r.project}, ${r.votes} votes`}
+                      className={`flex min-w-[56px] disabled:pointer-events-none disabled:opacity-40 flex-col items-center gap-1 rounded-xl border px-3 py-2.5 transition-colors ${on ? 'border-black bg-black text-white dark:border-white dark:bg-white dark:text-black' : `${line} hover:border-black/40 dark:hover:border-white/40`}`}
                     >
                       <motion.span animate={on ? { y: [0, -4, 0] } : { y: 0 }} transition={{ duration: 0.35, ease }}>
                         <ArrowUp size={15} weight={on ? 'bold' : 'regular'} />
