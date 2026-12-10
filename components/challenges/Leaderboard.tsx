@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
-import { ArrowRight, ArrowUp, ArrowUpRight, GithubLogo, MagnifyingGlass, Warning, Eye, Prohibit } from '@phosphor-icons/react';
+import { ArrowRight, ArrowUp, ArrowUpRight, GithubLogo, MagnifyingGlass, Warning, Eye, Prohibit, Gavel } from '@phosphor-icons/react';
 import { ease, up } from '../motion';
 import { challengeBySlug, isOpen } from '@/lib/challenges';
 import { kind, left, repoOf, useNow } from './Challenges';
@@ -33,7 +33,7 @@ function ago(iso: string) {
 }
 
 /** count that slides up or down when it changes */
-function Count({ n }: { n: number }) {
+function Count({ n, pad }: { n: number; pad?: boolean }) {
   const prev = useRef(n);
   const dir = n >= prev.current ? 1 : -1;
   useEffect(() => void (prev.current = n), [n]);
@@ -41,10 +41,31 @@ function Count({ n }: { n: number }) {
     <span className="relative inline-flex overflow-hidden tabular-nums">
       <AnimatePresence mode="popLayout" initial={false}>
         <motion.span key={n} initial={{ y: `${dir * 100}%` }} animate={{ y: 0 }} exit={{ y: `${-dir * 100}%` }} transition={{ duration: 0.3, ease }}>
-          {n}
+          {pad ? String(n).padStart(2, '0') : n}
         </motion.span>
       </AnimatePresence>
     </span>
+  );
+}
+
+/** big countdown to results, shown once submissions close */
+function ResultsCountdown({ at }: { at: number }) {
+  const now = useNow();
+  const t = left(now === null ? 0 : at - now);
+  return (
+    <motion.div {...up(0.28)} className="mt-14">
+      <p className={`mb-4 ${mono} ${muted}`}>results in</p>
+      <div className="grid grid-cols-4 gap-2 sm:gap-3">
+        {([[t.d, 'days'], [t.h, 'hours'], [t.m, 'minutes'], [t.s, 'seconds']] as const).map(([v, k]) => (
+          <div key={k} className="rounded-2xl border border-[#b23a8a]/25 bg-[#7b3fe4]/[.05] px-3 py-5 sm:px-6 sm:py-7 dark:border-[#e0457b]/30 dark:bg-[#e0457b]/[.07]">
+            <p className="text-[44px] font-light leading-none tracking-[-0.04em] tabular-nums text-[#5b21b6] sm:text-[96px] dark:text-[#ffb3d1]">
+              {now === null ? '--' : <Count n={v} pad />}
+            </p>
+            <p className={`mt-3 ${mono} ${muted}`}>{k}</p>
+          </div>
+        ))}
+      </div>
+    </motion.div>
   );
 }
 
@@ -53,12 +74,12 @@ function CountdownBanner({ slug }: { slug: string }) {
   const c = challengeBySlug(slug)!;
   const now = useNow();
   const open = now === null || isOpen(c, now);
-  const t = now === null ? null : left(+new Date(c.closes) - now);
+  const t = now === null ? null : left(+new Date(open ? c.closes : `${c.results}T00:00:00+06:00`) - now);
   return (
     <div className="mx-auto max-w-[1280px] px-6 md:px-16">
       <div className="flex items-center gap-3 rounded-xl border border-black/10 bg-white py-2 pl-4 pr-2 shadow-[0_10px_30px_-18px_rgba(0,0,0,.35)] dark:border-white/10 dark:bg-[#111113]">
         <Image src="/challenges/gta6.png" alt={`Win ${c.prize}`} width={56} height={44} className="h-7 w-auto shrink-0" />
-        <span className="hidden whitespace-nowrap font-mono text-[12px] tracking-wide text-black/50 sm:inline dark:text-[#8A8F98]">{open ? 'submissions close in' : 'submissions closed'}</span>
+        <span className={`${open ? 'hidden sm:inline' : 'truncate'} whitespace-nowrap font-mono text-[12px] tracking-wide text-black/50 dark:text-[#8A8F98]`}>{open ? 'submissions close in' : `submissions closed, results on ${new Date(`${c.results}T00:00:00+06:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'Asia/Dhaka' })}`}</span>
         {open && (
           <span className="ml-auto flex items-center gap-1 font-mono tabular-nums">
             {(([[t?.d, 'd'], [t?.h, 'h'], [t?.m, 'm'], [t?.s, 's']] as const)).map(([v, k], i) => (
@@ -125,14 +146,17 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
     return [...list].sort((a, b) => (sort === 'top' ? rank.get(a.id)! - rank.get(b.id)! : +new Date(b.created_at) - +new Date(a.created_at)));
   }, [rows, q, sort, rank]);
   const total = rows.reduce((s, r) => s + r.votes, 0);
-  const open = !mounted || isOpen(c);
+  const clock = useNow();
+  const open = clock === null || isOpen(c, clock);
+  const resultsAt = +new Date(`${c.results}T00:00:00+06:00`);
+  const resultsDay = new Date(resultsAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'Asia/Dhaka' });
 
   // trades a Cloudflare token for an hour of voting
   const human = (token: string) =>
     fetch('/api/challenge/human', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token }) }).then((r) => r.ok, () => false);
 
   async function vote(id: string) {
-    if (busy.current.has(id)) return;
+    if (busy.current.has(id) || !open) return;
     busy.current.add(id);
     const was = mine.has(id);
     // optimistic: flip now, put it back if the server says no
@@ -193,9 +217,11 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
               <motion.div {...up(0.08)}>
                 <Image src="/challenges/gta6.png" alt={`Win ${c.prize}`} width={140} height={110} className="h-auto w-[96px] sm:w-[120px]" />
               </motion.div>
-              <motion.h1 {...up(0.1)} className="mt-6 text-[48px] font-medium leading-[0.95] tracking-[-0.04em] sm:text-[88px]">Leaderboard.</motion.h1>
-              <motion.p {...up(0.18)} className={`mt-6 max-w-xl text-[18px] leading-relaxed ${muted}`}>
-                Every project shipped for {c.name}. Open them, try them, vote for the ones you would actually use. Top two win {c.prize}.
+              <motion.h1 key={String(open)} {...up(0.1)} className="mt-6 text-[48px] font-medium leading-[0.95] tracking-[-0.04em] sm:text-[88px]">{open ? 'Leaderboard.' : 'Thank you, builders.'}</motion.h1>
+              <motion.p key={`p${open}`} {...up(0.18)} className={`mt-6 max-w-xl text-[18px] leading-relaxed ${muted}`}>
+                {open
+                  ? `Every project shipped for ${c.name}. Open them, try them, vote for the ones you would actually use. Top two win ${c.prize}.`
+                  : `Submissions are closed and voting has ended. Our judges are now checking all ${rows.length} entries. Two of them win ${c.prize} on ${resultsDay}.`}
               </motion.p>
             </div>
             <motion.div {...up(0.24)} className="grid gap-3 sm:flex">
@@ -205,7 +231,9 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
             </motion.div>
           </div>
 
-          <motion.div {...up(0.32)} className={`mt-14 grid grid-cols-3 border-y ${line}`}>
+          {!open && <ResultsCountdown at={resultsAt} />}
+
+          <motion.div {...up(0.32)} className={`${open ? 'mt-14' : 'mt-8'} grid grid-cols-3 border-y ${line}`}>
             {[
               [rows.length, 'entries'],
               [total, 'votes'],
@@ -237,6 +265,16 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
           <kbd className={`hidden rounded border px-1.5 ${mono} text-[10px] sm:inline ${line} ${muted}`}>/</kbd>
         </label>
       </div>
+
+      {!open && (
+        <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, ease }} className={`mt-6 flex gap-3 rounded-2xl border p-5 text-[15px] leading-relaxed ${line}`}>
+          <Gavel size={18} className="mt-0.5 shrink-0" />
+          <p>
+            <span className="font-medium">Final vote counts.</span>{' '}
+            <span className={muted}>Votes show us what people love, but the judges decide. A project with many votes can still lose to one with more potential, so the winners may not be the top two here.</span>
+          </p>
+        </motion.div>
+      )}
 
       {/* board */}
       <div className={`mt-6 border-t ${line}`}>
@@ -286,7 +324,7 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
             <ol>
               {shown.map((r) => {
                 const n = rank.get(r.id)!;
-                const prize = n <= c.winners && r.votes > 0;
+                const prize = open && n <= c.winners && r.votes > 0;
                 const on = mine.has(r.id);
                 const rp = repoOf(r.repo_url);
                 return (
@@ -337,7 +375,7 @@ export function Leaderboard({ slug, entries, voted, demo }: { slug: string; entr
                       type="button"
                       whileTap={{ scale: 0.92 }}
                       onClick={() => vote(r.id)}
-                      disabled={r.paused}
+                      disabled={r.paused || !open}
                       title={r.paused ? 'Voting suspended, under review' : undefined}
                       aria-pressed={on}
                       aria-label={r.paused ? `Voting suspended for ${r.project}, ${r.votes} votes` : `${on ? 'Remove vote for' : 'Vote for'} ${r.project}, ${r.votes} votes`}

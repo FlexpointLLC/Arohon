@@ -3,11 +3,14 @@ import { cookies, headers } from 'next/headers';
 import { checkBotId } from 'botid/server';
 import { dbReady, toggleVote } from '@/lib/challengeDb';
 import { isHuman } from '@/lib/turnstile';
+import { CHALLENGES, isOpen } from '@/lib/challenges';
 
 // Layers against vote scripts: real browser (BotID), Bangladesh IP, one vote per browser cookie and per IP, rate caps in the database.
 // ponytail: no login. Add Google sign in to vote if scripts get past this.
 export async function POST(req: Request) {
   if (!dbReady) return NextResponse.json({ error: 'Voting is not open yet.' }, { status: 503 });
+  // ponytail: one challenge today; look up the entry's challenge when a second one opens
+  if (!CHALLENGES.some((c) => isOpen(c))) return NextResponse.json({ error: 'Voting has closed. Results on 15 December.' }, { status: 403 });
   const { entry } = await req.json().catch(() => ({}));
   if (typeof entry !== 'string' || !/^[0-9a-f-]{36}$/.test(entry)) return NextResponse.json({ error: 'Invalid entry' }, { status: 400 });
 

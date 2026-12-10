@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowRight, ArrowUpRight, Check, Copy, ShareNetwork } from '@phosphor-icons/react';
+import { ArrowRight, ArrowUpRight, Check, Copy, MagnifyingGlass, ShareNetwork, Trophy } from '@phosphor-icons/react';
 import { ease, up } from '../motion';
 import { CHALLENGES, isOpen, type Challenge } from '@/lib/challenges';
 import { Turnstile } from './Turnstile';
@@ -238,8 +238,52 @@ function SubmitForm({ c }: { c: Challenge }) {
   );
 }
 
+/** shown on the submit page once the deadline passes */
+function ClosedView({ c }: { c: Challenge }) {
+  const day = (iso: string) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'Asia/Dhaka' });
+  const steps = [
+    { icon: Check, title: 'Submissions closed', when: day(c.closes), state: 'done' },
+    { icon: MagnifyingGlass, title: 'Checking every submission', when: 'Now', state: 'now' },
+    { icon: Trophy, title: 'Results published', when: day(c.results), state: 'next' },
+  ] as const;
+  return (
+    <motion.section initial={{ opacity: 0, y: 16, filter: 'blur(6px)' }} animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }} transition={{ duration: 0.7, ease }} className="mt-12">
+      <p className={`${mono} ${muted}`}>submissions closed</p>
+      <h2 className="mt-4 text-[32px] font-medium leading-[1.05] tracking-[-0.03em] sm:text-[40px]">Thank you for taking part.</h2>
+      <p className={`mt-4 text-[17px] leading-relaxed ${muted}`}>Every builder who shipped something made this challenge. We are now checking all of your submissions, one by one.</p>
+
+      <ol className={`mt-10 border-t ${line}`}>
+        {steps.map((s, i) => (
+          <motion.li key={s.title} initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.5, ease, delay: 0.25 + i * 0.12 }} className={`relative flex items-center gap-4 overflow-hidden border-b py-5 ${line}`}>
+            <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border ${s.state === 'done' ? 'border-black bg-black text-white dark:border-white dark:bg-white dark:text-black' : line} ${s.state === 'next' ? 'opacity-50' : ''}`}>
+              <s.icon size={15} weight={s.state === 'done' ? 'bold' : 'regular'} />
+            </span>
+            <span className={`flex-1 text-[16px] font-medium ${s.state === 'next' ? 'opacity-50' : ''}`}>{s.title}</span>
+            <span className={`${mono} text-[13px] ${muted}`}>{s.when}</span>
+            {s.state === 'now' && (
+              <motion.span aria-hidden className="absolute bottom-0 left-0 h-px w-1/3 bg-gradient-to-r from-transparent via-[#7b3fe4] to-transparent dark:via-[#e0457b]" animate={{ x: ['-100%', '300%'] }} transition={{ duration: 2.4, ease: 'linear', repeat: Infinity }} />
+            )}
+          </motion.li>
+        ))}
+      </ol>
+
+      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.6, delay: 0.7 }} className={`mt-8 rounded-2xl border p-5 text-[15px] leading-relaxed ${line}`}>
+        <p className="font-medium">A note on votes</p>
+        <p className={`mt-1.5 ${muted}`}>Votes show us what people love, but the judges decide. A project with many votes can still lose to one with more potential, so the winners may not be the top two on the leaderboard.</p>
+      </motion.div>
+
+      <p className={`mt-8 text-[15px] ${muted}`}>Results on {day(c.results)}. We email both winners and post the results on our socials.</p>
+      <Link href={`/challenges/${c.slug}`} className="mt-6 inline-flex items-center gap-2 rounded-full bg-black px-6 py-3.5 text-[15px] font-medium text-white transition-transform active:scale-[.98] dark:bg-white dark:text-black">
+        See all submissions <ArrowRight size={16} />
+      </Link>
+    </motion.section>
+  );
+}
+
 export function ChallengeDetail({ slug }: { slug: string }) {
   const c = CHALLENGES.find((x) => x.slug === slug)!;
+  const now = useNow();
+  const closed = now !== null && !isOpen(c, now);
   return (
     <div className="mx-auto max-w-[640px] px-6 pb-32 pt-28 sm:pt-36">
       <motion.div {...up(0.05)} className={`flex items-center gap-3 ${mono} ${muted}`}>
@@ -249,14 +293,20 @@ export function ChallengeDetail({ slug }: { slug: string }) {
       <motion.h1 {...up(0.1)} className="mt-8 text-[44px] font-medium leading-[0.95] tracking-[-0.04em] sm:text-[64px]">{c.name}.</motion.h1>
       <motion.p {...up(0.16)} className={`mt-4 text-[18px] leading-relaxed ${muted}`}>{c.tagline}</motion.p>
 
-      <motion.section {...up(0.22)} className="mt-12">
-        <p className={`mb-3 ${mono} ${muted}`}>closes in</p>
-        <Countdown c={c} />
-      </motion.section>
+      {closed ? (
+        <ClosedView c={c} />
+      ) : (
+        <>
+          <motion.section {...up(0.22)} className="mt-12">
+            <p className={`mb-3 ${mono} ${muted}`}>closes in</p>
+            <Countdown c={c} />
+          </motion.section>
 
-      <motion.section {...up(0.28)} id="submit" className="mt-14 scroll-mt-28">
-        <SubmitForm c={c} />
-      </motion.section>
+          <motion.section {...up(0.28)} id="submit" className="mt-14 scroll-mt-28">
+            <SubmitForm c={c} />
+          </motion.section>
+        </>
+      )}
 
       <section className="mt-20">
         <p className={`${mono} ${muted}`}>faq</p>

@@ -25,7 +25,7 @@ export const CHALLENGES: Challenge[] = [
     winners: 2,
     opens: '2026-11-25T00:00:00+06:00',
     closes: '2026-12-10T23:59:59+06:00',
-    results: '2026-12-20',
+    results: '2026-12-15',
     faq: [
       ['What should I build?', 'Anything that solves a real problem. Study tools, health, small business, farming, money, games, rides, safety. Be creative. If it helps someone and it works, it counts.'],
       ['What do I need to submit?', 'A link we can open (APK, Play Store, TestFlight, Vercel or Netlify, a Figma prototype or a demo video). A GitHub repo is optional, but it helps us judge the code. If you add one, keep it public until results are out.'],
