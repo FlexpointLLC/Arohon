@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const title = post.metaTitle || post.title;
   const description = post.metaDescription || post.excerpt || undefined;
   const url = `${BLOG_URL}/${slug}`;
-  const images = [{ url: post.mainImage || `${SITE_URL}/hero.png`, width: 1200, height: 630, alt: post.title }];
+  const images = [{ url: post.mainImage || `${SITE_URL}/og/arohon-ride-sharing-app-bangladesh.jpg`, width: 1200, height: 630, alt: post.title }];
   return {
     title: { absolute: `${title} | Arohon Blog` },
     description,
@@ -100,7 +100,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       '@type': 'BlogPosting',
       headline: post.title,
       description: post.metaDescription || post.excerpt,
-      image: post.mainImage || `${SITE_URL}/hero.png`,
+      image: post.mainImage || `${SITE_URL}/og/arohon-ride-sharing-app-bangladesh.jpg`,
       datePublished: post.publishedAt,
       dateModified: post._updatedAt || post.publishedAt,
       mainEntityOfPage: url,

@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: title },
     description: c.brief.slice(0, 155),
     alternates: { canonical: `/challenges/${c.slug}/submit` },
-    openGraph: { title, description: c.tagline, url: `/challenges/${c.slug}/submit`, images: ['/hero.png'] },
-    twitter: { card: 'summary_large_image', title, description: c.tagline },
+    openGraph: { title, description: c.tagline, url: `/challenges/${c.slug}/submit`, images: [{ url: '/og/build-for-bangladesh-challenge-gta-6.jpg', width: 1200, height: 630, alt: 'Build for Bangladesh, an Arohon challenge. Two builders win GTA 6' }] },
+    twitter: { card: 'summary_large_image', images: ['/og/build-for-bangladesh-challenge-gta-6.jpg'], title, description: c.tagline },
   };
 }
 

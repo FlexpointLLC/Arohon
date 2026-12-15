@@ -62,12 +62,12 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_BD',
     siteName: 'Arohon',
-    images: [{ url: '/hero.png', width: 1200, height: 630, alt: 'Arohon - Ride safe in Bangladesh' }],
+    images: [{ url: '/og/arohon-ride-sharing-app-bangladesh.jpg', width: 1200, height: 630, alt: 'Arohon, the ride sharing platform in Bangladesh' }],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@Arohonride',
-    images: ['/hero.png'],
+    images: ['/og/arohon-ride-sharing-app-bangladesh.jpg'],
   },
   robots: {
     index: true,
@@ -106,7 +106,6 @@ export default function RootLayout({
             __html: `try{var lp=location.pathname;if(lp==='/bn'||lp.indexOf('/bn/')===0){document.documentElement.lang='bn';lp=lp.slice(3)||'/'}var t=localStorage.getItem('theme');var d=t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;if(d&&(['/', '/ride', '/driver', '/services', '/services/business', '/services/parcel', '/services/rental', '/services/food', '/services/ambulance', '/services/airport', '/services/payment', '/safety', '/cities', '/about', '/contact', '/partners', '/join-our-team', '/whats-new', '/blog', '/terms', '/terms-customers', '/terms-promo-code', '/terms-return-refund', '/privacy', '/delete-account', '/terms-parcel', '/terms-food', '/terms-rental', '/terms-rewards', '/terms-merchants', '/community-guidelines', '/promotion', '/compare', '/challenges'].includes(lp)||lp.indexOf('/compare/')===0||lp.indexOf('/challenges/')===0||location.pathname.indexOf('/blog/')===0||location.pathname.indexOf('/track/')===0||lp.indexOf('/promotion/')===0||location.hostname.indexOf('blogs.')===0))document.documentElement.classList.add('dark')}catch(e){}try{if(sessionStorage.getItem('intro')==='1'||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-seen')}catch(e){document.documentElement.classList.add('intro-seen')}`,
           }}
         />
-        <link rel="preload" as="image" href="/hero.png" fetchPriority="high" />
       </head>
       <body className={`antialiased ${sans.className}`}>
         <JsonLd data={ORGANIZATION_JSON_LD} />

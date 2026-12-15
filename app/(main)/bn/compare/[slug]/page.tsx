@@ -20,6 +20,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: b.metaTitle },
     description: b.metaDescription,
     alternates: { canonical: `/bn/compare/${slug}`, languages: { 'x-default': `/compare/${slug}`, en: `/compare/${slug}`, bn: `/bn/compare/${slug}` } },
-    openGraph: { title: b.metaTitle, description: b.metaDescription, url: `https://arohon.co/bn/compare/${slug}`, images: ['/hero.png'], locale: 'bn_BD' },
+    openGraph: { title: b.metaTitle, description: b.metaDescription, url: `https://arohon.co/bn/compare/${slug}`, images: [{ url: '/og/arohon-ride-sharing-app-bangladesh.jpg', width: 1200, height: 630, alt: 'Arohon, the ride sharing platform in Bangladesh' }], locale: 'bn_BD' },
   };
 }

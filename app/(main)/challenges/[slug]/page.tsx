@@ -12,12 +12,13 @@ export const generateStaticParams = () => CHALLENGES.map((c) => ({ slug: c.slug 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const c = challengeBySlug((await params).slug);
   if (!c) return {};
-  const title = `${c.name}: Vote and Win GTA 6 | Arohon Challenge`;
+  const title = `${c.name}: Win GTA 6 | Arohon Challenge`;
   return {
     title: { absolute: title },
-    description: `See every project submitted to ${c.name} and vote for the ones you would use. Top two win GTA 6.`,
+    description: `See every project built for ${c.name}, the Arohon challenge for developers and designers. The judges pick two to win GTA 6.`,
     alternates: { canonical: `/challenges/${c.slug}` },
-    openGraph: { title, url: `/challenges/${c.slug}`, images: ['/hero.png'] },
+    openGraph: { title, url: `/challenges/${c.slug}`, images: [{ url: '/og/build-for-bangladesh-challenge-gta-6.jpg', width: 1200, height: 630, alt: 'Build for Bangladesh, an Arohon challenge. Two builders win GTA 6' }] },
+    twitter: { card: 'summary_large_image', title, images: ['/og/build-for-bangladesh-challenge-gta-6.jpg'] },
   };
 }
 

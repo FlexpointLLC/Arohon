@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: c.metaTitle },
     description: c.metaDescription,
     alternates: { canonical: `/compare/${c.slug}`, languages: { 'x-default': `/compare/${c.slug}`, en: `/compare/${c.slug}`, bn: `/bn/compare/${c.slug}` } },
-    openGraph: { title: c.metaTitle, description: c.metaDescription, url: `${SITE_URL}/compare/${c.slug}`, images: ["/hero.png"] },
+    openGraph: { title: c.metaTitle, description: c.metaDescription, url: `${SITE_URL}/compare/${c.slug}`, images: [{ url: '/og/arohon-ride-sharing-app-bangladesh.jpg', width: 1200, height: 630, alt: 'Arohon, the ride sharing platform in Bangladesh' }] },
   };
 }
 

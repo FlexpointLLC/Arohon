@@ -32,7 +32,7 @@ export const LOCAL_BUSINESS_JSON_LD = {
   '@type': 'LocalBusiness',
   '@id': `${SITE_URL}/#organization`,
   name: 'Arohon',
-  image: `${SITE_URL}/hero.png`,
+  image: `${SITE_URL}/og/arohon-ride-sharing-app-bangladesh.jpg`,
   url: SITE_URL,
   description:
     'Ride-sharing and ride-booking in Bangladesh. Plan your journey, book a ride, or arrange a trip. City rides, intercity travel, hourly rental. Verified drivers, live tracking.',
