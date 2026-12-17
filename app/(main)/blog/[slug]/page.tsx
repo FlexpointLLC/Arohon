@@ -66,7 +66,7 @@ function faqs(body: Block[]) {
   let on = false;
   for (const b of body) {
     if (b._type !== 'block') continue;
-    if (b.style === 'h2') { on = /faq|frequently asked/i.test(text(b)); continue; }
+    if (b.style === 'h2') { on = /faq|frequently asked|সাধারণ প্রশ্ন/i.test(text(b)); continue; }
     if (!on) continue;
     const t = text(b);
     if (b.style === 'h3' || t.endsWith('?')) out.push({ q: t, a: '' });
@@ -104,7 +104,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       datePublished: post.publishedAt,
       dateModified: post._updatedAt || post.publishedAt,
       mainEntityOfPage: url,
-      inLanguage: 'en',
+      inLanguage: /[\u0980-\u09ff]/.test(post.title) ? 'bn' : 'en',
       author: { '@type': 'Organization', name: 'Arohon', url: SITE_URL },
       publisher: { '@type': 'Organization', name: 'Arohon', logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` } },
     },
